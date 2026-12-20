@@ -9,7 +9,7 @@ Model **Discrete Event Simulation (DES)** gerbang keluar (*tap-out*) **Karcis vs
   - `00_parameter_model.csv`
   - `03_model_input_terpilih.csv`
   - `input_models.json`
-- [`Panduan_Lengkap_Model_TapOut_SimPy_dan_AnyLogic.pdf`](Panduan_Lengkap_Model_TapOut_SimPy_dan_AnyLogic.pdf) — Panduan lengkap 14 halaman (Bahasa Indonesia): penjelasan tiap variabel, diagram blok, perbandingan SimPy vs AnyLogic, interpretasi hasil, dan **panduan membuat model AnyLogic secara manual dari nol (8 langkah)**.
+- [`Panduan_Lengkap_Model_TapOut_SimPy_dan_AnyLogic.pdf`](Panduan_Lengkap_Model_TapOut_SimPy_dan_AnyLogic.pdf) — Panduan lengkap 13 halaman (Bahasa Indonesia): penjelasan tiap variabel, diagram blok, perbandingan SimPy vs AnyLogic, interpretasi hasil, dan **panduan membuat model AnyLogic secara manual dari nol (8 langkah)**.
 
 ## Fitur Utama Model
 - **Animasi 2D Gerbang & Kendaraan Nyata** (AnyLogic Space Markup):
