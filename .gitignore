@@ -1,0 +1,10 @@
+TapOutModel/build/
+TapOutModel/src-gen/
+*.bak
+*.db
+.settings/
+.project
+.classpath
+__pycache__/
+*.pyc
+hasil_anylogic_*.csv
