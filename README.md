@@ -10,8 +10,6 @@ Model **Discrete Event Simulation (DES)** gerbang keluar (*tap-out*) **Karcis vs
   - `03_model_input_terpilih.csv`
   - `input_models.json`
 - [`Panduan_Lengkap_Model_TapOut_SimPy_dan_AnyLogic.pdf`](Panduan_Lengkap_Model_TapOut_SimPy_dan_AnyLogic.pdf) — Panduan lengkap 13 halaman (Bahasa Indonesia): penjelasan tiap variabel, diagram blok, perbandingan SimPy vs AnyLogic, interpretasi hasil, dan **panduan membuat model AnyLogic secara manual dari nol (8 langkah)**.
-- [`Laporan/`](Laporan/) — Laporan lengkap 46 halaman; perbandingan SimPy dan AnyLogic ada di Bagian 6.8 dan 6.9.
-- [`Perbandingan SimPy vs AnyLogic/`](Perbandingan%20SimPy%20vs%20AnyLogic/) — Versi Word Bagian 6.8 dan 6.9, serta data empat kali eksperimen 900 run.
 - [`Modul Tutorial AnyLogic/`](Modul%20Tutorial%20AnyLogic/) — Bahan belajar membuat model dari nol:
   - `Modul Tutorial AnyLogic Tap-Out.docx` — modul langkah demi langkah.
   - `Video/Video Tutorial AnyLogic.mp4` — video 25 menit tanpa suara, dengan nomor tahap yang sama seperti modul.
