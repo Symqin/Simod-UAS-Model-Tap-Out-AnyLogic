@@ -63,13 +63,9 @@ Rata-rata waktu tunggu antrean dalam detik, ± setengah lebar CI 95%, dari 50 re
 Sumber: [`hasil_anylogic_skenario.csv`](Modul%20Tutorial%20AnyLogic/Contoh%20Jadi/Rekaman/hasil_anylogic_skenario.csv) dari model `TapOutRekaman`. Pembahasan lengkap dan perbandingannya dengan SimPy ada di [laporan](Laporan/), Bagian 6.8 dan 6.9.
 
 ## Cara Kerja Model
-```mermaid
-flowchart LR
-    A[sourceArrivals<br/>kedatangan Poisson] --> B{selectLane<br/>antrean terpendek}
-    B --> Q1[queueLane1] --> D1[delayLane1] --> X[sinkExit]
-    B --> Q2[queueLane2] --> D2[delayLane2] --> X
-    B --> Q3[queueLane3] --> D3[delayLane3] --> X
-```
+![Diagram alur: sourceArrivals, selectLane, tiga pasang queueLane dan delayLane, lalu sinkExit](gambar/diagram-alur.png)
+
+Kendaraan datang dari `sourceArrivals`, dipilihkan jalur oleh `selectLane`, mengantre di `queueLane1..3`, dilayani di `delayLane1..3`, lalu keluar lewat `sinkExit`.
 
 - **Kedatangan:** Poisson selama `3600 s`, ditutup `stopArrivalsEvent`. Setelah itu sistem dikosongkan (*drain*) sampai antrean habis.
 - **Pemilihan jalur:** *Join-the-Shortest-Queue* (JSQ) dengan disiplin FIFO. Kalau seri, dipilih jalur berindeks terendah.
