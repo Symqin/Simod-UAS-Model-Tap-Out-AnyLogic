@@ -9,6 +9,7 @@ Model **Discrete Event Simulation (DES)** gerbang keluar (*tap-out*) **Karcis vs
   - `00_parameter_model.csv`
   - `03_model_input_terpilih.csv`
   - `input_models.json`
+- [`Laporan/`](Laporan/) — Laporan lengkap 46 halaman; perbandingan SimPy dan AnyLogic ada di Bagian 6.8 dan 6.9.
 - [`Modul Tutorial AnyLogic/`](Modul%20Tutorial%20AnyLogic/) — Bahan belajar membuat model dari nol:
   - `Modul Tutorial AnyLogic Tap-Out.docx` — modul langkah demi langkah.
   - `Video/Video Tutorial AnyLogic.mp4` — video 25 menit tanpa suara, dengan nomor tahap yang sama seperti modul.
