@@ -1,0 +1,15 @@
+String key = r.getCellName() + "|" + r.getScenarioName() + "|" + String.format(java.util.Locale.US, "%.2f", r.rateMultiplier);
+java.util.ArrayList<double[]> list = statsMap.get(key);
+if (list == null) {
+    list = new java.util.ArrayList<double[]>();
+    statsMap.put(key, list);
+}
+list.add(new double[] {
+    r.wqMean,
+    r.wqP95,
+    r.wMean,
+    r.lqAvg,
+    r.utilMean,
+    r.overtimeS,
+    (double) r.nArrivalsAll
+});

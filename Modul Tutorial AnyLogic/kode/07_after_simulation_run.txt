@@ -1,0 +1,7 @@
+synchronized (this) {
+    recordRun(root);
+    completedRuns++;
+    if (completedRuns >= getMaximumIterations()) {
+        printAndExportSummary();
+    }
+}

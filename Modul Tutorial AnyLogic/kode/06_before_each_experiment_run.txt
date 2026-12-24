@@ -1,0 +1,2 @@
+completedRuns = 0;
+statsMap.clear();

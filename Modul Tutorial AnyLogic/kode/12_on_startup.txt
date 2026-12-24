@@ -1,0 +1,3 @@
+if (initialQueue > 0) {
+    sourceArrivals.inject(initialQueue);
+}

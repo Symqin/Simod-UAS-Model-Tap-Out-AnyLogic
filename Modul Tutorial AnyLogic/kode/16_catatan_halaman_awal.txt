@@ -1,0 +1,12 @@
+Catatan Eksperimen:
+• Durasi sesi: 3600 detik (1 jam), lalu
+  sistem dikosongkan (drain) otomatis.
+• Disiplin: FIFO, Join-the-Shortest-Queue.
+• Waktu layanan: Gamma, Inverse Gaussian
+  (Michael-Schucany-Haas), & Empiris dari
+  hasil_simulasi/input_models.json.
+• Seed tetap: 20261006 (reproduktif).
+
+Eksperimen Multi-Run:
+• ScenarioComparison (900 run)
+• SensitivityAnalysis (450 run)

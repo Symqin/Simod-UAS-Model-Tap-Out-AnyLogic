@@ -1,0 +1,1 @@
+Main.CELL_NAMES[(int) Math.max(0, Math.min(5, Math.round(selCell)))]

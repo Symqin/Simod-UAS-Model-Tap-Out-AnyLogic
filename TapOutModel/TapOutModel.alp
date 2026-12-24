@@ -4,7 +4,7 @@
 	         AnyLogic Project File
 *************************************************
 -->
-<AnyLogicWorkspace WorkspaceVersion="1.9" AnyLogicVersion="8.9.10.202609241721" AlpVersion="8.9.10">
+<AnyLogicWorkspace WorkspaceVersion="1.9" AnyLogicVersion="8.9.11.202612161250" AlpVersion="8.9.11">
 <Model>
 	<Id>1797000000001</Id>
 	<Name><![CDATA[TapOutModel]]></Name>
@@ -15,14 +15,14 @@
 	<Folders>
 	</Folders>
 	<ActiveObjectClasses>
-		<!--   =========   Active Object Class: Vehicle   ========  -->
+		<!--   =========   Active Object Class   ========  -->
 		<ActiveObjectClass>
 			<Id>1797000000002</Id>
 			<Name><![CDATA[Vehicle]]></Name>
 			<Generic>false</Generic>
 			<GenericParameter>
 				<Id>1797000000084</Id>
-				<Name><![CDATA[vehicleGenericParam]]></Name>
+				<Name><![CDATA[1797000000084]]></Name>
 				<GenericParameterValue Class="CodeValue">
 					<Code><![CDATA[T extends Agent]]></Code>
 				</GenericParameterValue>
@@ -35,12 +35,12 @@
 			<MakeDefaultViewArea>true</MakeDefaultViewArea>
 			<SceneGridColor/>
 			<SceneBackgroundColor>-4144960</SceneBackgroundColor>
-			<EnvironmentResourceRef></EnvironmentResourceRef>
-			<EnvironmentType>NONE</EnvironmentType>
-			<EnvironmentRotationX>0</EnvironmentRotationX>
-			<EnvironmentRotationY>0</EnvironmentRotationY>
-			<EnvironmentRotationZ>0</EnvironmentRotationZ>
-			<EnvironmentIntensity>1</EnvironmentIntensity>
+            <EnvironmentResourceRef></EnvironmentResourceRef>
+            <EnvironmentType>NONE</EnvironmentType>
+            <EnvironmentRotationX>0</EnvironmentRotationX>
+            <EnvironmentRotationY>0</EnvironmentRotationY>
+            <EnvironmentRotationZ>0</EnvironmentRotationZ>
+            <EnvironmentIntensity>1</EnvironmentIntensity>
 			<AgentProperties>
 				<EnvironmentDefinesInitialLocation>true</EnvironmentDefinesInitialLocation>
 				<RotateAnimationTowardsMovement>true</RotateAnimationTowardsMovement>
@@ -91,17 +91,17 @@
 			</EnvironmentProperties>
 			<DatasetsCreationProperties>
 				<AutoCreate>true</AutoCreate>
-				<Id>1797000000085</Id>
-				<OccurrenceAtTime>true</OccurrenceAtTime>
-				<OccurrenceDate>1796976000000</OccurrenceDate>
-				<OccurrenceTime Class="CodeUnitValue">
-					<Code><![CDATA[0]]></Code>
-					<Unit Class="TimeUnits"><![CDATA[SECOND]]></Unit>
-				</OccurrenceTime>
-				<RecurrenceCode Class="CodeUnitValue">
-					<Code><![CDATA[1]]></Code>
-					<Unit Class="TimeUnits"><![CDATA[SECOND]]></Unit>
-				</RecurrenceCode>
+					<Id>1797000000085</Id>
+					<OccurrenceAtTime>true</OccurrenceAtTime>
+					<OccurrenceDate>1796976000000</OccurrenceDate>
+					<OccurrenceTime Class="CodeUnitValue">
+						<Code><![CDATA[0]]></Code>
+						<Unit Class="TimeUnits"><![CDATA[SECOND]]></Unit>
+					</OccurrenceTime>
+					<RecurrenceCode Class="CodeUnitValue">
+						<Code><![CDATA[1]]></Code>
+						<Unit Class="TimeUnits"><![CDATA[SECOND]]></Unit>
+					</RecurrenceCode>
 			</DatasetsCreationProperties>
 			<ScaleRuler>
 				<Id>1797000000086</Id>
@@ -120,7 +120,6 @@
 				<InheritedFromParentAgentType>true</InheritedFromParentAgentType>
 			</ScaleRuler>
 			<CurrentLevel>1797000000003</CurrentLevel>
-			<ConnectionsId>1797000000004</ConnectionsId>
 			<Variables>
 				<Variable Class="PlainVariable">
 					<Id>1797000000087</Id>
@@ -131,7 +130,7 @@
 					<PresentationFlag>true</PresentationFlag>
 					<ShowLabel>true</ShowLabel>
 					<Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
-						<Type><![CDATA[double]]></Type>
+						<Type><![CDATA[double]]></Type>        
 						<InitialValue Class="CodeValue">
 							<Code><![CDATA[0.0]]></Code>
 						</InitialValue>
@@ -146,7 +145,7 @@
 					<PresentationFlag>true</PresentationFlag>
 					<ShowLabel>true</ShowLabel>
 					<Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
-						<Type><![CDATA[double]]></Type>
+						<Type><![CDATA[double]]></Type>        
 						<InitialValue Class="CodeValue">
 							<Code><![CDATA[0.0]]></Code>
 						</InitialValue>
@@ -161,7 +160,7 @@
 					<PresentationFlag>true</PresentationFlag>
 					<ShowLabel>true</ShowLabel>
 					<Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
-						<Type><![CDATA[double]]></Type>
+						<Type><![CDATA[double]]></Type>        
 						<InitialValue Class="CodeValue">
 							<Code><![CDATA[0.0]]></Code>
 						</InitialValue>
@@ -176,7 +175,7 @@
 					<PresentationFlag>true</PresentationFlag>
 					<ShowLabel>true</ShowLabel>
 					<Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
-						<Type><![CDATA[boolean]]></Type>
+						<Type><![CDATA[boolean]]></Type>        
 						<InitialValue Class="CodeValue">
 							<Code><![CDATA[false]]></Code>
 						</InitialValue>
@@ -191,7 +190,7 @@
 					<PresentationFlag>true</PresentationFlag>
 					<ShowLabel>true</ShowLabel>
 					<Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
-						<Type><![CDATA[int]]></Type>
+						<Type><![CDATA[int]]></Type>        
 						<InitialValue Class="CodeValue">
 							<Code><![CDATA[0]]></Code>
 						</InitialValue>
@@ -207,10 +206,8 @@
 					<PublicFlag>false</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
 					<ShowLabel>true</ShowLabel>
-					<HandleReceiveInConnections>false</HandleReceiveInConnections>
 					<AgentLinkType>COLLECTION_OF_LINKS</AgentLinkType>
 					<AgentLinkBidirectional>true</AgentLinkBidirectional>
-					<MessageType><![CDATA[Object]]></MessageType>
 					<LineStyle>SOLID</LineStyle>
 					<LineWidth>1</LineWidth>
 					<LineColor>-16777216</LineColor>
@@ -219,6 +216,8 @@
 					<LineArrowPosition>END</LineArrowPosition>
 				</AgentLink>
 			</AgentLinks>
+
+
 			<Presentation>
 				<Level>
 					<Id>1797000000003</Id>
@@ -231,7 +230,8 @@
 					<DrawMode>SHAPE_DRAW_2D</DrawMode>
 					<Z>0</Z>
 					<LevelVisibility>DIM_NON_CURRENT</LevelVisibility>
-					<Presentation>
+
+			<Presentation>
 				<Rectangle>
 					<Id>1797000000092</Id>
 					<Name><![CDATA[tireFL]]></Name>
@@ -500,19 +500,16 @@
 					<FillColor>-1096636</FillColor>
 					<FillMaterial>null</FillMaterial>
 				</Rectangle>
-					</Presentation>
+			</Presentation>
+
 				</Level>
 			</Presentation>
-		</ActiveObjectClass>
 
-		<!--   =========   Active Object Class: Main   ========  -->
+		</ActiveObjectClass>
+		<!--   =========   Active Object Class   ========  -->
 		<ActiveObjectClass>
 			<Id>1797000000005</Id>
 			<Name><![CDATA[Main]]></Name>
-			<Import><![CDATA[import java.util.*; import java.io.*;]]></Import>
-			<StartupCode><![CDATA[if (initialQueue > 0) {
-    sourceArrivals.inject(initialQueue);
-}]]></StartupCode>
 			<AdditionalClassCode><![CDATA[// =========================================================================
 // Data Parameter Sel & Model Waktu Layanan (diturunkan dari input_models.json)
 // =========================================================================
@@ -1041,10 +1038,14 @@ public String getLaneShortLabel(int idx) {
     }
     return String.format("J%d · %s\nAntre: %d", idx + 1, getLaneRoleLabel(idx), getLaneQueueSize(idx));
 }]]></AdditionalClassCode>
+			<Import><![CDATA[import java.util.*; import java.io.*;]]></Import>
+			<StartupCode><![CDATA[if (initialQueue > 0) {
+    sourceArrivals.inject(initialQueue);
+}]]></StartupCode>
 			<Generic>false</Generic>
 			<GenericParameter>
 				<Id>1797000000104</Id>
-				<Name><![CDATA[mainGenericParam]]></Name>
+				<Name><![CDATA[1797000000104]]></Name>
 				<GenericParameterValue Class="CodeValue">
 					<Code><![CDATA[T extends Agent]]></Code>
 				</GenericParameterValue>
@@ -1057,12 +1058,12 @@ public String getLaneShortLabel(int idx) {
 			<MakeDefaultViewArea>true</MakeDefaultViewArea>
 			<SceneGridColor/>
 			<SceneBackgroundColor>-4144960</SceneBackgroundColor>
-			<EnvironmentResourceRef></EnvironmentResourceRef>
-			<EnvironmentType>NONE</EnvironmentType>
-			<EnvironmentRotationX>0</EnvironmentRotationX>
-			<EnvironmentRotationY>0</EnvironmentRotationY>
-			<EnvironmentRotationZ>0</EnvironmentRotationZ>
-			<EnvironmentIntensity>1</EnvironmentIntensity>
+            <EnvironmentResourceRef></EnvironmentResourceRef>
+            <EnvironmentType>NONE</EnvironmentType>
+            <EnvironmentRotationX>0</EnvironmentRotationX>
+            <EnvironmentRotationY>0</EnvironmentRotationY>
+            <EnvironmentRotationZ>0</EnvironmentRotationZ>
+            <EnvironmentIntensity>1</EnvironmentIntensity>
 			<AgentProperties>
 				<EnvironmentDefinesInitialLocation>true</EnvironmentDefinesInitialLocation>
 				<RotateAnimationTowardsMovement>true</RotateAnimationTowardsMovement>
@@ -1113,17 +1114,17 @@ public String getLaneShortLabel(int idx) {
 			</EnvironmentProperties>
 			<DatasetsCreationProperties>
 				<AutoCreate>true</AutoCreate>
-				<Id>1797000000105</Id>
-				<OccurrenceAtTime>true</OccurrenceAtTime>
-				<OccurrenceDate>1796976000000</OccurrenceDate>
-				<OccurrenceTime Class="CodeUnitValue">
-					<Code><![CDATA[0]]></Code>
-					<Unit Class="TimeUnits"><![CDATA[SECOND]]></Unit>
-				</OccurrenceTime>
-				<RecurrenceCode Class="CodeUnitValue">
-					<Code><![CDATA[1]]></Code>
-					<Unit Class="TimeUnits"><![CDATA[SECOND]]></Unit>
-				</RecurrenceCode>
+					<Id>1797000000105</Id>
+					<OccurrenceAtTime>true</OccurrenceAtTime>
+					<OccurrenceDate>1796976000000</OccurrenceDate>
+					<OccurrenceTime Class="CodeUnitValue">
+						<Code><![CDATA[0]]></Code>
+						<Unit Class="TimeUnits"><![CDATA[SECOND]]></Unit>
+					</OccurrenceTime>
+					<RecurrenceCode Class="CodeUnitValue">
+						<Code><![CDATA[1]]></Code>
+						<Unit Class="TimeUnits"><![CDATA[SECOND]]></Unit>
+					</RecurrenceCode>
 			</DatasetsCreationProperties>
 			<ScaleRuler>
 				<Id>1797000000106</Id>
@@ -1142,176 +1143,7 @@ public String getLaneShortLabel(int idx) {
 				<InheritedFromParentAgentType>true</InheritedFromParentAgentType>
 			</ScaleRuler>
 			<CurrentLevel>1797000000006</CurrentLevel>
-			<ConnectionsId>1797000000007</ConnectionsId>
 			<Variables>
-				<Variable Class="Parameter">
-					<Id>1797000000008</Id>
-					<Name><![CDATA[cellIndex]]></Name>
-					<X>-200</X><Y>60</Y>
-					<Label><X>15</X><Y>0</Y></Label>
-					<PublicFlag>false</PublicFlag>
-					<PresentationFlag>true</PresentationFlag>
-					<ShowLabel>true</ShowLabel>
-					<Properties SaveInSnapshot="true" ModificatorType="STATIC">
-						<Type><![CDATA[int]]></Type>
-						<UnitType>NONE</UnitType>
-						<SdArray>false</SdArray>
-						<DefaultValue Class="CodeValue">
-							<Code><![CDATA[2]]></Code>
-						</DefaultValue>
-						<ParameterEditor>
-							<Id>1797000000034</Id>
-							<EditorContolType>TEXT_BOX</EditorContolType>
-							<MinSliderValue>0</MinSliderValue>
-							<MaxSliderValue>100</MaxSliderValue>
-							<DelimeterType>NO_DELIMETER</DelimeterType>
-						</ParameterEditor>
-					</Properties>
-				</Variable>
-				<Variable Class="Parameter">
-					<Id>1797000000009</Id>
-					<Name><![CDATA[scenarioIndex]]></Name>
-					<X>-200</X><Y>90</Y>
-					<Label><X>15</X><Y>0</Y></Label>
-					<PublicFlag>false</PublicFlag>
-					<PresentationFlag>true</PresentationFlag>
-					<ShowLabel>true</ShowLabel>
-					<Properties SaveInSnapshot="true" ModificatorType="STATIC">
-						<Type><![CDATA[int]]></Type>
-						<UnitType>NONE</UnitType>
-						<SdArray>false</SdArray>
-						<DefaultValue Class="CodeValue">
-							<Code><![CDATA[0]]></Code>
-						</DefaultValue>
-						<ParameterEditor>
-							<Id>1797000000035</Id>
-							<EditorContolType>TEXT_BOX</EditorContolType>
-							<MinSliderValue>0</MinSliderValue>
-							<MaxSliderValue>100</MaxSliderValue>
-							<DelimeterType>NO_DELIMETER</DelimeterType>
-						</ParameterEditor>
-					</Properties>
-				</Variable>
-				<Variable Class="Parameter">
-					<Id>1797000000010</Id>
-					<Name><![CDATA[rateMultiplier]]></Name>
-					<X>-200</X><Y>120</Y>
-					<Label><X>15</X><Y>0</Y></Label>
-					<PublicFlag>false</PublicFlag>
-					<PresentationFlag>true</PresentationFlag>
-					<ShowLabel>true</ShowLabel>
-					<Properties SaveInSnapshot="true" ModificatorType="STATIC">
-						<Type><![CDATA[double]]></Type>
-						<UnitType>NONE</UnitType>
-						<SdArray>false</SdArray>
-						<DefaultValue Class="CodeValue">
-							<Code><![CDATA[1.0]]></Code>
-						</DefaultValue>
-						<ParameterEditor>
-							<Id>1797000000036</Id>
-							<EditorContolType>TEXT_BOX</EditorContolType>
-							<MinSliderValue>0</MinSliderValue>
-							<MaxSliderValue>100</MaxSliderValue>
-							<DelimeterType>NO_DELIMETER</DelimeterType>
-						</ParameterEditor>
-					</Properties>
-				</Variable>
-				<Variable Class="Parameter">
-					<Id>1797000000011</Id>
-					<Name><![CDATA[sessionDuration]]></Name>
-					<X>-200</X><Y>150</Y>
-					<Label><X>15</X><Y>0</Y></Label>
-					<PublicFlag>false</PublicFlag>
-					<PresentationFlag>true</PresentationFlag>
-					<ShowLabel>true</ShowLabel>
-					<Properties SaveInSnapshot="true" ModificatorType="STATIC">
-						<Type><![CDATA[double]]></Type>
-						<UnitType>NONE</UnitType>
-						<SdArray>false</SdArray>
-						<DefaultValue Class="CodeValue">
-							<Code><![CDATA[3600.0]]></Code>
-						</DefaultValue>
-						<ParameterEditor>
-							<Id>1797000000037</Id>
-							<EditorContolType>TEXT_BOX</EditorContolType>
-							<MinSliderValue>0</MinSliderValue>
-							<MaxSliderValue>100</MaxSliderValue>
-							<DelimeterType>NO_DELIMETER</DelimeterType>
-						</ParameterEditor>
-					</Properties>
-				</Variable>
-				<Variable Class="Parameter">
-					<Id>1797000000012</Id>
-					<Name><![CDATA[waitThreshold]]></Name>
-					<X>-200</X><Y>180</Y>
-					<Label><X>15</X><Y>0</Y></Label>
-					<PublicFlag>false</PublicFlag>
-					<PresentationFlag>true</PresentationFlag>
-					<ShowLabel>true</ShowLabel>
-					<Properties SaveInSnapshot="true" ModificatorType="STATIC">
-						<Type><![CDATA[double]]></Type>
-						<UnitType>NONE</UnitType>
-						<SdArray>false</SdArray>
-						<DefaultValue Class="CodeValue">
-							<Code><![CDATA[60.0]]></Code>
-						</DefaultValue>
-						<ParameterEditor>
-							<Id>1797000000038</Id>
-							<EditorContolType>TEXT_BOX</EditorContolType>
-							<MinSliderValue>0</MinSliderValue>
-							<MaxSliderValue>100</MaxSliderValue>
-							<DelimeterType>NO_DELIMETER</DelimeterType>
-						</ParameterEditor>
-					</Properties>
-				</Variable>
-				<Variable Class="Parameter">
-					<Id>1797000000013</Id>
-					<Name><![CDATA[initialQueue]]></Name>
-					<X>-200</X><Y>210</Y>
-					<Label><X>15</X><Y>0</Y></Label>
-					<PublicFlag>false</PublicFlag>
-					<PresentationFlag>true</PresentationFlag>
-					<ShowLabel>true</ShowLabel>
-					<Properties SaveInSnapshot="true" ModificatorType="STATIC">
-						<Type><![CDATA[int]]></Type>
-						<UnitType>NONE</UnitType>
-						<SdArray>false</SdArray>
-						<DefaultValue Class="CodeValue">
-							<Code><![CDATA[0]]></Code>
-						</DefaultValue>
-						<ParameterEditor>
-							<Id>1797000000039</Id>
-							<EditorContolType>TEXT_BOX</EditorContolType>
-							<MinSliderValue>0</MinSliderValue>
-							<MaxSliderValue>100</MaxSliderValue>
-							<DelimeterType>NO_DELIMETER</DelimeterType>
-						</ParameterEditor>
-					</Properties>
-				</Variable>
-				<Variable Class="Parameter">
-					<Id>1797000000014</Id>
-					<Name><![CDATA[repIndex]]></Name>
-					<X>-200</X><Y>240</Y>
-					<Label><X>15</X><Y>0</Y></Label>
-					<PublicFlag>false</PublicFlag>
-					<PresentationFlag>true</PresentationFlag>
-					<ShowLabel>true</ShowLabel>
-					<Properties SaveInSnapshot="true" ModificatorType="STATIC">
-						<Type><![CDATA[int]]></Type>
-						<UnitType>NONE</UnitType>
-						<SdArray>false</SdArray>
-						<DefaultValue Class="CodeValue">
-							<Code><![CDATA[0]]></Code>
-						</DefaultValue>
-						<ParameterEditor>
-							<Id>1797000000040</Id>
-							<EditorContolType>TEXT_BOX</EditorContolType>
-							<MinSliderValue>0</MinSliderValue>
-							<MaxSliderValue>100</MaxSliderValue>
-							<DelimeterType>NO_DELIMETER</DelimeterType>
-						</ParameterEditor>
-					</Properties>
-				</Variable>
 				<Variable Class="PlainVariable">
 					<Id>1797000000041</Id>
 					<Name><![CDATA[arrivalsClosed]]></Name>
@@ -1321,7 +1153,7 @@ public String getLaneShortLabel(int idx) {
 					<PresentationFlag>true</PresentationFlag>
 					<ShowLabel>true</ShowLabel>
 					<Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
-						<Type><![CDATA[boolean]]></Type>
+						<Type><![CDATA[boolean]]></Type>        
 						<InitialValue Class="CodeValue">
 							<Code><![CDATA[false]]></Code>
 						</InitialValue>
@@ -1336,7 +1168,7 @@ public String getLaneShortLabel(int idx) {
 					<PresentationFlag>true</PresentationFlag>
 					<ShowLabel>true</ShowLabel>
 					<Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
-						<Type><![CDATA[boolean]]></Type>
+						<Type><![CDATA[boolean]]></Type>        
 						<InitialValue Class="CodeValue">
 							<Code><![CDATA[false]]></Code>
 						</InitialValue>
@@ -1351,7 +1183,7 @@ public String getLaneShortLabel(int idx) {
 					<PresentationFlag>true</PresentationFlag>
 					<ShowLabel>true</ShowLabel>
 					<Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
-						<Type><![CDATA[int]]></Type>
+						<Type><![CDATA[int]]></Type>        
 						<InitialValue Class="CodeValue">
 							<Code><![CDATA[0]]></Code>
 						</InitialValue>
@@ -1366,7 +1198,7 @@ public String getLaneShortLabel(int idx) {
 					<PresentationFlag>true</PresentationFlag>
 					<ShowLabel>true</ShowLabel>
 					<Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
-						<Type><![CDATA[int]]></Type>
+						<Type><![CDATA[int]]></Type>        
 						<InitialValue Class="CodeValue">
 							<Code><![CDATA[0]]></Code>
 						</InitialValue>
@@ -1381,7 +1213,7 @@ public String getLaneShortLabel(int idx) {
 					<PresentationFlag>true</PresentationFlag>
 					<ShowLabel>true</ShowLabel>
 					<Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
-						<Type><![CDATA[double]]></Type>
+						<Type><![CDATA[double]]></Type>        
 						<InitialValue Class="CodeValue">
 							<Code><![CDATA[0.0]]></Code>
 						</InitialValue>
@@ -1396,7 +1228,7 @@ public String getLaneShortLabel(int idx) {
 					<PresentationFlag>true</PresentationFlag>
 					<ShowLabel>true</ShowLabel>
 					<Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
-						<Type><![CDATA[double]]></Type>
+						<Type><![CDATA[double]]></Type>        
 						<InitialValue Class="CodeValue">
 							<Code><![CDATA[0.0]]></Code>
 						</InitialValue>
@@ -1411,7 +1243,7 @@ public String getLaneShortLabel(int idx) {
 					<PresentationFlag>true</PresentationFlag>
 					<ShowLabel>true</ShowLabel>
 					<Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
-						<Type><![CDATA[double]]></Type>
+						<Type><![CDATA[double]]></Type>        
 						<InitialValue Class="CodeValue">
 							<Code><![CDATA[0.0]]></Code>
 						</InitialValue>
@@ -1426,7 +1258,7 @@ public String getLaneShortLabel(int idx) {
 					<PresentationFlag>true</PresentationFlag>
 					<ShowLabel>true</ShowLabel>
 					<Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
-						<Type><![CDATA[double]]></Type>
+						<Type><![CDATA[double]]></Type>        
 						<InitialValue Class="CodeValue">
 							<Code><![CDATA[0.0]]></Code>
 						</InitialValue>
@@ -1441,7 +1273,7 @@ public String getLaneShortLabel(int idx) {
 					<PresentationFlag>true</PresentationFlag>
 					<ShowLabel>true</ShowLabel>
 					<Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
-						<Type><![CDATA[double]]></Type>
+						<Type><![CDATA[double]]></Type>        
 						<InitialValue Class="CodeValue">
 							<Code><![CDATA[0.0]]></Code>
 						</InitialValue>
@@ -1456,7 +1288,7 @@ public String getLaneShortLabel(int idx) {
 					<PresentationFlag>true</PresentationFlag>
 					<ShowLabel>true</ShowLabel>
 					<Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
-						<Type><![CDATA[double]]></Type>
+						<Type><![CDATA[double]]></Type>        
 						<InitialValue Class="CodeValue">
 							<Code><![CDATA[0.0]]></Code>
 						</InitialValue>
@@ -1471,7 +1303,7 @@ public String getLaneShortLabel(int idx) {
 					<PresentationFlag>true</PresentationFlag>
 					<ShowLabel>true</ShowLabel>
 					<Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
-						<Type><![CDATA[double]]></Type>
+						<Type><![CDATA[double]]></Type>        
 						<InitialValue Class="CodeValue">
 							<Code><![CDATA[0.0]]></Code>
 						</InitialValue>
@@ -1486,7 +1318,7 @@ public String getLaneShortLabel(int idx) {
 					<PresentationFlag>true</PresentationFlag>
 					<ShowLabel>true</ShowLabel>
 					<Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
-						<Type><![CDATA[double]]></Type>
+						<Type><![CDATA[double]]></Type>        
 						<InitialValue Class="CodeValue">
 							<Code><![CDATA[0.0]]></Code>
 						</InitialValue>
@@ -1501,7 +1333,7 @@ public String getLaneShortLabel(int idx) {
 					<PresentationFlag>true</PresentationFlag>
 					<ShowLabel>true</ShowLabel>
 					<Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
-						<Type><![CDATA[double]]></Type>
+						<Type><![CDATA[double]]></Type>        
 						<InitialValue Class="CodeValue">
 							<Code><![CDATA[0.0]]></Code>
 						</InitialValue>
@@ -1516,7 +1348,7 @@ public String getLaneShortLabel(int idx) {
 					<PresentationFlag>true</PresentationFlag>
 					<ShowLabel>true</ShowLabel>
 					<Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
-						<Type><![CDATA[double]]></Type>
+						<Type><![CDATA[double]]></Type>        
 						<InitialValue Class="CodeValue">
 							<Code><![CDATA[0.0]]></Code>
 						</InitialValue>
@@ -1531,7 +1363,7 @@ public String getLaneShortLabel(int idx) {
 					<PresentationFlag>true</PresentationFlag>
 					<ShowLabel>true</ShowLabel>
 					<Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
-						<Type><![CDATA[double]]></Type>
+						<Type><![CDATA[double]]></Type>        
 						<InitialValue Class="CodeValue">
 							<Code><![CDATA[0.0]]></Code>
 						</InitialValue>
@@ -1546,7 +1378,7 @@ public String getLaneShortLabel(int idx) {
 					<PresentationFlag>true</PresentationFlag>
 					<ShowLabel>true</ShowLabel>
 					<Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
-						<Type><![CDATA[double]]></Type>
+						<Type><![CDATA[double]]></Type>        
 						<InitialValue Class="CodeValue">
 							<Code><![CDATA[0.0]]></Code>
 						</InitialValue>
@@ -1561,7 +1393,7 @@ public String getLaneShortLabel(int idx) {
 					<PresentationFlag>true</PresentationFlag>
 					<ShowLabel>true</ShowLabel>
 					<Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
-						<Type><![CDATA[double]]></Type>
+						<Type><![CDATA[double]]></Type>        
 						<InitialValue Class="CodeValue">
 							<Code><![CDATA[Double.NaN]]></Code>
 						</InitialValue>
@@ -1576,7 +1408,7 @@ public String getLaneShortLabel(int idx) {
 					<PresentationFlag>true</PresentationFlag>
 					<ShowLabel>true</ShowLabel>
 					<Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
-						<Type><![CDATA[double]]></Type>
+						<Type><![CDATA[double]]></Type>        
 						<InitialValue Class="CodeValue">
 							<Code><![CDATA[Double.NaN]]></Code>
 						</InitialValue>
@@ -1591,7 +1423,7 @@ public String getLaneShortLabel(int idx) {
 					<PresentationFlag>true</PresentationFlag>
 					<ShowLabel>true</ShowLabel>
 					<Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
-						<Type><![CDATA[double]]></Type>
+						<Type><![CDATA[double]]></Type>        
 						<InitialValue Class="CodeValue">
 							<Code><![CDATA[Double.NaN]]></Code>
 						</InitialValue>
@@ -1606,7 +1438,7 @@ public String getLaneShortLabel(int idx) {
 					<PresentationFlag>true</PresentationFlag>
 					<ShowLabel>true</ShowLabel>
 					<Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
-						<Type><![CDATA[double]]></Type>
+						<Type><![CDATA[double]]></Type>        
 						<InitialValue Class="CodeValue">
 							<Code><![CDATA[Double.NaN]]></Code>
 						</InitialValue>
@@ -1621,7 +1453,7 @@ public String getLaneShortLabel(int idx) {
 					<PresentationFlag>true</PresentationFlag>
 					<ShowLabel>true</ShowLabel>
 					<Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
-						<Type><![CDATA[double]]></Type>
+						<Type><![CDATA[double]]></Type>        
 						<InitialValue Class="CodeValue">
 							<Code><![CDATA[Double.NaN]]></Code>
 						</InitialValue>
@@ -1636,11 +1468,179 @@ public String getLaneShortLabel(int idx) {
 					<PresentationFlag>true</PresentationFlag>
 					<ShowLabel>true</ShowLabel>
 					<Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
-						<Type><![CDATA[double]]></Type>
+						<Type><![CDATA[double]]></Type>        
 						<InitialValue Class="CodeValue">
 							<Code><![CDATA[Double.NaN]]></Code>
 						</InitialValue>
 					</Properties>
+				</Variable>
+				<Variable Class="Parameter">
+					<Id>1797000000008</Id>
+					<Name><![CDATA[cellIndex]]></Name>
+					<X>-200</X><Y>60</Y>
+					<Label><X>15</X><Y>0</Y></Label>
+					<PublicFlag>false</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>true</ShowLabel>
+					<Properties SaveInSnapshot="true" ModificatorType="STATIC">
+						<Type><![CDATA[int]]></Type>
+						<UnitType><![CDATA[NONE]]></UnitType>
+						<SdArray>false</SdArray>
+						<DefaultValue Class="CodeValue">
+							<Code><![CDATA[2]]></Code>
+						</DefaultValue>
+						<ParameterEditor>
+							<Id>1797000000034</Id>
+							<EditorContolType>TEXT_BOX</EditorContolType>
+							<MinSliderValue><![CDATA[0]]></MinSliderValue>
+							<MaxSliderValue><![CDATA[100]]></MaxSliderValue>
+							<DelimeterType>NO_DELIMETER</DelimeterType>
+						</ParameterEditor>
+					</Properties>                 
+				</Variable>
+				<Variable Class="Parameter">
+					<Id>1797000000009</Id>
+					<Name><![CDATA[scenarioIndex]]></Name>
+					<X>-200</X><Y>90</Y>
+					<Label><X>15</X><Y>0</Y></Label>
+					<PublicFlag>false</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>true</ShowLabel>
+					<Properties SaveInSnapshot="true" ModificatorType="STATIC">
+						<Type><![CDATA[int]]></Type>
+						<UnitType><![CDATA[NONE]]></UnitType>
+						<SdArray>false</SdArray>
+						<DefaultValue Class="CodeValue">
+							<Code><![CDATA[0]]></Code>
+						</DefaultValue>
+						<ParameterEditor>
+							<Id>1797000000035</Id>
+							<EditorContolType>TEXT_BOX</EditorContolType>
+							<MinSliderValue><![CDATA[0]]></MinSliderValue>
+							<MaxSliderValue><![CDATA[100]]></MaxSliderValue>
+							<DelimeterType>NO_DELIMETER</DelimeterType>
+						</ParameterEditor>
+					</Properties>                 
+				</Variable>
+				<Variable Class="Parameter">
+					<Id>1797000000010</Id>
+					<Name><![CDATA[rateMultiplier]]></Name>
+					<X>-200</X><Y>120</Y>
+					<Label><X>15</X><Y>0</Y></Label>
+					<PublicFlag>false</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>true</ShowLabel>
+					<Properties SaveInSnapshot="true" ModificatorType="STATIC">
+						<Type><![CDATA[double]]></Type>
+						<UnitType><![CDATA[NONE]]></UnitType>
+						<SdArray>false</SdArray>
+						<DefaultValue Class="CodeValue">
+							<Code><![CDATA[1.0]]></Code>
+						</DefaultValue>
+						<ParameterEditor>
+							<Id>1797000000036</Id>
+							<EditorContolType>TEXT_BOX</EditorContolType>
+							<MinSliderValue><![CDATA[0]]></MinSliderValue>
+							<MaxSliderValue><![CDATA[100]]></MaxSliderValue>
+							<DelimeterType>NO_DELIMETER</DelimeterType>
+						</ParameterEditor>
+					</Properties>                 
+				</Variable>
+				<Variable Class="Parameter">
+					<Id>1797000000011</Id>
+					<Name><![CDATA[sessionDuration]]></Name>
+					<X>-200</X><Y>150</Y>
+					<Label><X>15</X><Y>0</Y></Label>
+					<PublicFlag>false</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>true</ShowLabel>
+					<Properties SaveInSnapshot="true" ModificatorType="STATIC">
+						<Type><![CDATA[double]]></Type>
+						<UnitType><![CDATA[NONE]]></UnitType>
+						<SdArray>false</SdArray>
+						<DefaultValue Class="CodeValue">
+							<Code><![CDATA[3600.0]]></Code>
+						</DefaultValue>
+						<ParameterEditor>
+							<Id>1797000000037</Id>
+							<EditorContolType>TEXT_BOX</EditorContolType>
+							<MinSliderValue><![CDATA[0]]></MinSliderValue>
+							<MaxSliderValue><![CDATA[100]]></MaxSliderValue>
+							<DelimeterType>NO_DELIMETER</DelimeterType>
+						</ParameterEditor>
+					</Properties>                 
+				</Variable>
+				<Variable Class="Parameter">
+					<Id>1797000000012</Id>
+					<Name><![CDATA[waitThreshold]]></Name>
+					<X>-200</X><Y>180</Y>
+					<Label><X>15</X><Y>0</Y></Label>
+					<PublicFlag>false</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>true</ShowLabel>
+					<Properties SaveInSnapshot="true" ModificatorType="STATIC">
+						<Type><![CDATA[double]]></Type>
+						<UnitType><![CDATA[NONE]]></UnitType>
+						<SdArray>false</SdArray>
+						<DefaultValue Class="CodeValue">
+							<Code><![CDATA[60.0]]></Code>
+						</DefaultValue>
+						<ParameterEditor>
+							<Id>1797000000038</Id>
+							<EditorContolType>TEXT_BOX</EditorContolType>
+							<MinSliderValue><![CDATA[0]]></MinSliderValue>
+							<MaxSliderValue><![CDATA[100]]></MaxSliderValue>
+							<DelimeterType>NO_DELIMETER</DelimeterType>
+						</ParameterEditor>
+					</Properties>                 
+				</Variable>
+				<Variable Class="Parameter">
+					<Id>1797000000013</Id>
+					<Name><![CDATA[initialQueue]]></Name>
+					<X>-200</X><Y>210</Y>
+					<Label><X>15</X><Y>0</Y></Label>
+					<PublicFlag>false</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>true</ShowLabel>
+					<Properties SaveInSnapshot="true" ModificatorType="STATIC">
+						<Type><![CDATA[int]]></Type>
+						<UnitType><![CDATA[NONE]]></UnitType>
+						<SdArray>false</SdArray>
+						<DefaultValue Class="CodeValue">
+							<Code><![CDATA[0]]></Code>
+						</DefaultValue>
+						<ParameterEditor>
+							<Id>1797000000039</Id>
+							<EditorContolType>TEXT_BOX</EditorContolType>
+							<MinSliderValue><![CDATA[0]]></MinSliderValue>
+							<MaxSliderValue><![CDATA[100]]></MaxSliderValue>
+							<DelimeterType>NO_DELIMETER</DelimeterType>
+						</ParameterEditor>
+					</Properties>                 
+				</Variable>
+				<Variable Class="Parameter">
+					<Id>1797000000014</Id>
+					<Name><![CDATA[repIndex]]></Name>
+					<X>-200</X><Y>240</Y>
+					<Label><X>15</X><Y>0</Y></Label>
+					<PublicFlag>false</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>true</ShowLabel>
+					<Properties SaveInSnapshot="true" ModificatorType="STATIC">
+						<Type><![CDATA[int]]></Type>
+						<UnitType><![CDATA[NONE]]></UnitType>
+						<SdArray>false</SdArray>
+						<DefaultValue Class="CodeValue">
+							<Code><![CDATA[0]]></Code>
+						</DefaultValue>
+						<ParameterEditor>
+							<Id>1797000000040</Id>
+							<EditorContolType>TEXT_BOX</EditorContolType>
+							<MinSliderValue><![CDATA[0]]></MinSliderValue>
+							<MaxSliderValue><![CDATA[100]]></MaxSliderValue>
+							<DelimeterType>NO_DELIMETER</DelimeterType>
+						</ParameterEditor>
+					</Properties>                 
 				</Variable>
 			</Variables>
 			<Connectors>
@@ -2020,10 +2020,8 @@ checkDrainComplete();]]></Action>
 					<PublicFlag>false</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
 					<ShowLabel>true</ShowLabel>
-					<HandleReceiveInConnections>false</HandleReceiveInConnections>
 					<AgentLinkType>COLLECTION_OF_LINKS</AgentLinkType>
 					<AgentLinkBidirectional>true</AgentLinkBidirectional>
-					<MessageType><![CDATA[Object]]></MessageType>
 					<LineStyle>SOLID</LineStyle>
 					<LineWidth>1</LineWidth>
 					<LineColor>-16777216</LineColor>
@@ -2032,6 +2030,7 @@ checkDrainComplete();]]></Action>
 					<LineArrowPosition>END</LineArrowPosition>
 				</AgentLink>
 			</AgentLinks>
+
 			<EmbeddedObjects>
 				<EmbeddedObject>
 					<Id>1797000000015</Id>
@@ -2108,6 +2107,96 @@ checkDrainComplete();]]></Action>
 						<Parameter>
 							<Name><![CDATA[multipleEntitiesPerArrival]]></Name>
 						</Parameter>
+						<Parameter>
+							<Name><![CDATA[firstArrivalMode]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[firstArrivalTime]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[setAgentParametersFromDB]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[databaseTable]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[arrivalDate]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[locationType]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[locationX]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[locationY]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[locationZ]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[locationLatitude]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[locationLongitude]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[locationGeoPlaceName]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[locationXYZInNetwork]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[locationNetwork]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[locationLevel]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[locationNode]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[locationAttractor]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[speed]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[changeDimensions]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[length]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[width]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[height]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[enableCustomStartTime]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[startTime]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[addToCustomPopulation]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[population]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[pushProtocol]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[discardHangingEntities]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[onBeforeArrival]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[onDiscard]]></Name>
+						</Parameter>
 					</Parameters>
 					<ReplicationFlag>false</ReplicationFlag>
 					<Replication Class="CodeValue">
@@ -2145,6 +2234,7 @@ checkDrainComplete();]]></Action>
 					</LocationNameCode>
 					<InitializationType>SPECIFIED_NUMBER</InitializationType>
 					<InitializationDatabaseTableQuery>
+						<Id>0</Id>
 						<TableReference>
 						</TableReference>
 					</InitializationDatabaseTableQuery>
@@ -2220,6 +2310,30 @@ checkDrainComplete();]]></Action>
 						<Parameter>
 							<Name><![CDATA[probability5]]></Name>
 						</Parameter>
+						<Parameter>
+							<Name><![CDATA[exitNumber]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[choiceIsVolatile]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[onEnter]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[onExit1]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[onExit2]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[onExit3]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[onExit4]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[onExit5]]></Name>
+						</Parameter>
 					</Parameters>
 					<ReplicationFlag>false</ReplicationFlag>
 					<Replication Class="CodeValue">
@@ -2257,6 +2371,7 @@ checkDrainComplete();]]></Action>
 					</LocationNameCode>
 					<InitializationType>SPECIFIED_NUMBER</InitializationType>
 					<InitializationDatabaseTableQuery>
+						<Id>0</Id>
 						<TableReference>
 						</TableReference>
 					</InitializationDatabaseTableQuery>
@@ -2302,6 +2417,48 @@ checkDrainComplete();]]></Action>
 								<Code><![CDATA[pathQueue1]]></Code>
 							</Value>
 						</Parameter>
+						<Parameter>
+							<Name><![CDATA[queuing]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[priority]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[comparison]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[enableTimeout]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[timeout]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[enablePreemption]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[restoreEntityLocationOnExit]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[forceStatisticsCollection]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[onEnter]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[onAtExit]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[onExit]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[onExitTimeout]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[onExitPreempted]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[onRemove]]></Name>
+						</Parameter>
 					</Parameters>
 					<ReplicationFlag>false</ReplicationFlag>
 					<Replication Class="CodeValue">
@@ -2339,6 +2496,7 @@ checkDrainComplete();]]></Action>
 					</LocationNameCode>
 					<InitializationType>SPECIFIED_NUMBER</InitializationType>
 					<InitializationDatabaseTableQuery>
+						<Id>0</Id>
 						<TableReference>
 						</TableReference>
 					</InitializationDatabaseTableQuery>
@@ -2400,6 +2558,27 @@ checkDrainComplete();]]></Action>
 								<Code><![CDATA[agent.serviceStartTime = time();]]></Code>
 							</Value>
 						</Parameter>
+						<Parameter>
+							<Name><![CDATA[type]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[pushProtocol]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[restoreEntityLocationOnExit]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[forceStatisticsCollection]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[onAtExit]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[onExit]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[onRemove]]></Name>
+						</Parameter>
 					</Parameters>
 					<ReplicationFlag>false</ReplicationFlag>
 					<Replication Class="CodeValue">
@@ -2437,6 +2616,7 @@ checkDrainComplete();]]></Action>
 					</LocationNameCode>
 					<InitializationType>SPECIFIED_NUMBER</InitializationType>
 					<InitializationDatabaseTableQuery>
+						<Id>0</Id>
 						<TableReference>
 						</TableReference>
 					</InitializationDatabaseTableQuery>
@@ -2482,6 +2662,48 @@ checkDrainComplete();]]></Action>
 								<Code><![CDATA[pathQueue2]]></Code>
 							</Value>
 						</Parameter>
+						<Parameter>
+							<Name><![CDATA[queuing]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[priority]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[comparison]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[enableTimeout]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[timeout]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[enablePreemption]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[restoreEntityLocationOnExit]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[forceStatisticsCollection]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[onEnter]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[onAtExit]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[onExit]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[onExitTimeout]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[onExitPreempted]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[onRemove]]></Name>
+						</Parameter>
 					</Parameters>
 					<ReplicationFlag>false</ReplicationFlag>
 					<Replication Class="CodeValue">
@@ -2519,6 +2741,7 @@ checkDrainComplete();]]></Action>
 					</LocationNameCode>
 					<InitializationType>SPECIFIED_NUMBER</InitializationType>
 					<InitializationDatabaseTableQuery>
+						<Id>0</Id>
 						<TableReference>
 						</TableReference>
 					</InitializationDatabaseTableQuery>
@@ -2580,6 +2803,27 @@ checkDrainComplete();]]></Action>
 								<Code><![CDATA[agent.serviceStartTime = time();]]></Code>
 							</Value>
 						</Parameter>
+						<Parameter>
+							<Name><![CDATA[type]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[pushProtocol]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[restoreEntityLocationOnExit]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[forceStatisticsCollection]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[onAtExit]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[onExit]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[onRemove]]></Name>
+						</Parameter>
 					</Parameters>
 					<ReplicationFlag>false</ReplicationFlag>
 					<Replication Class="CodeValue">
@@ -2617,6 +2861,7 @@ checkDrainComplete();]]></Action>
 					</LocationNameCode>
 					<InitializationType>SPECIFIED_NUMBER</InitializationType>
 					<InitializationDatabaseTableQuery>
+						<Id>0</Id>
 						<TableReference>
 						</TableReference>
 					</InitializationDatabaseTableQuery>
@@ -2662,6 +2907,48 @@ checkDrainComplete();]]></Action>
 								<Code><![CDATA[pathQueue3]]></Code>
 							</Value>
 						</Parameter>
+						<Parameter>
+							<Name><![CDATA[queuing]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[priority]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[comparison]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[enableTimeout]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[timeout]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[enablePreemption]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[restoreEntityLocationOnExit]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[forceStatisticsCollection]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[onEnter]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[onAtExit]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[onExit]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[onExitTimeout]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[onExitPreempted]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[onRemove]]></Name>
+						</Parameter>
 					</Parameters>
 					<ReplicationFlag>false</ReplicationFlag>
 					<Replication Class="CodeValue">
@@ -2699,6 +2986,7 @@ checkDrainComplete();]]></Action>
 					</LocationNameCode>
 					<InitializationType>SPECIFIED_NUMBER</InitializationType>
 					<InitializationDatabaseTableQuery>
+						<Id>0</Id>
 						<TableReference>
 						</TableReference>
 					</InitializationDatabaseTableQuery>
@@ -2760,6 +3048,27 @@ checkDrainComplete();]]></Action>
 								<Code><![CDATA[agent.serviceStartTime = time();]]></Code>
 							</Value>
 						</Parameter>
+						<Parameter>
+							<Name><![CDATA[type]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[pushProtocol]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[restoreEntityLocationOnExit]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[forceStatisticsCollection]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[onAtExit]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[onExit]]></Name>
+						</Parameter>
+						<Parameter>
+							<Name><![CDATA[onRemove]]></Name>
+						</Parameter>
 					</Parameters>
 					<ReplicationFlag>false</ReplicationFlag>
 					<Replication Class="CodeValue">
@@ -2797,6 +3106,7 @@ checkDrainComplete();]]></Action>
 					</LocationNameCode>
 					<InitializationType>SPECIFIED_NUMBER</InitializationType>
 					<InitializationDatabaseTableQuery>
+						<Id>0</Id>
 						<TableReference>
 						</TableReference>
 					</InitializationDatabaseTableQuery>
@@ -2876,6 +3186,7 @@ checkDrainComplete();]]></Action>
 					</LocationNameCode>
 					<InitializationType>SPECIFIED_NUMBER</InitializationType>
 					<InitializationDatabaseTableQuery>
+						<Id>0</Id>
 						<TableReference>
 						</TableReference>
 					</InitializationDatabaseTableQuery>
@@ -2884,6 +3195,7 @@ checkDrainComplete();]]></Action>
 					</QuantityColumn>
 				</EmbeddedObject>
 			</EmbeddedObjects>
+
 			<Presentation>
 				<Level>
 					<Id>1797000000006</Id>
@@ -2896,7 +3208,8 @@ checkDrainComplete();]]></Action>
 					<DrawMode>SHAPE_DRAW_2D</DrawMode>
 					<Z>0</Z>
 					<LevelVisibility>DIM_NON_CURRENT</LevelVisibility>
-					<Presentation>
+
+			<Presentation>
 				<Rectangle>
 					<Id>1797000000109</Id>
 					<Name><![CDATA[headerBg]]></Name>
@@ -3208,124 +3521,135 @@ checkDrainComplete();]]></Action>
 					</Font>
 					<Alignment>LEFT</Alignment>
 				</Text>
-						<Network>
-							<Id>1797000000123</Id>
-							<Name><![CDATA[gateNetwork]]></Name>
-							<X>0</X><Y>0</Y>
-							<Label><X>10</X><Y>0</Y></Label>
-							<PublicFlag>true</PublicFlag>
-							<PresentationFlag>true</PresentationFlag>
-							<ShowLabel>false</ShowLabel>
-							<DrawMode>SHAPE_DRAW_2D</DrawMode>
-							<Presentation>
-						<Path>
-							<Id>1797000000124</Id>
-							<Name><![CDATA[pathQueue1]]></Name>
-							<X>574</X><Y>146</Y>
-							<Label><X>10</X><Y>0</Y></Label>
-							<PublicFlag>true</PublicFlag>
-							<PresentationFlag>true</PresentationFlag>
-							<ShowLabel>false</ShowLabel>
-							<DrawMode>SHAPE_DRAW_2D</DrawMode>
-							<Z>0</Z>
-							<LineColor>-7303024</LineColor>
-							<LineMaterial>null</LineMaterial>
-							<LineWidth>1</LineWidth>
-							<PathType>dashedLine</PathType>
-							<Width Class="UnitValue">
-								<Value Class="Double">1</Value>
-								<Unit Class="LengthUnits">METER</Unit>
-							</Width>
-							<Points>
-								<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
-								<Point><X>-25</X><Y>0</Y><Z>0</Z></Point>
-								<Point><X>25</X><Y>0</Y><Z>0</Z></Point>
-								<Point><X>236</X><Y>0</Y><Z>0</Z></Point>
-								<Point><X>211</X><Y>0</Y><Z>0</Z></Point>
-								<Point><X>261</X><Y>0</Y><Z>0</Z></Point>
-							</Points>
-							<Bidirectional>true</Bidirectional>
-							<SpeedLimit>false</SpeedLimit>
-							<SpeedLimitValue Class="CodeUnitValue">
-								<Code><![CDATA[10.0]]></Code>
-								<Unit Class="SpeedUnits">MPS</Unit>
-							</SpeedLimitValue>
-							<LimitNumberOfTransporters>false</LimitNumberOfTransporters>
-							<LimitNumberOfTransportersValue>10</LimitNumberOfTransportersValue>
-						</Path>
-						<Path>
-							<Id>1797000000125</Id>
-							<Name><![CDATA[pathQueue2]]></Name>
-							<X>574</X><Y>212</Y>
-							<Label><X>10</X><Y>0</Y></Label>
-							<PublicFlag>true</PublicFlag>
-							<PresentationFlag>true</PresentationFlag>
-							<ShowLabel>false</ShowLabel>
-							<DrawMode>SHAPE_DRAW_2D</DrawMode>
-							<Z>0</Z>
-							<LineColor>-7303024</LineColor>
-							<LineMaterial>null</LineMaterial>
-							<LineWidth>1</LineWidth>
-							<PathType>dashedLine</PathType>
-							<Width Class="UnitValue">
-								<Value Class="Double">1</Value>
-								<Unit Class="LengthUnits">METER</Unit>
-							</Width>
-							<Points>
-								<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
-								<Point><X>-25</X><Y>0</Y><Z>0</Z></Point>
-								<Point><X>25</X><Y>0</Y><Z>0</Z></Point>
-								<Point><X>236</X><Y>0</Y><Z>0</Z></Point>
-								<Point><X>211</X><Y>0</Y><Z>0</Z></Point>
-								<Point><X>261</X><Y>0</Y><Z>0</Z></Point>
-							</Points>
-							<Bidirectional>true</Bidirectional>
-							<SpeedLimit>false</SpeedLimit>
-							<SpeedLimitValue Class="CodeUnitValue">
-								<Code><![CDATA[10.0]]></Code>
-								<Unit Class="SpeedUnits">MPS</Unit>
-							</SpeedLimitValue>
-							<LimitNumberOfTransporters>false</LimitNumberOfTransporters>
-							<LimitNumberOfTransportersValue>10</LimitNumberOfTransportersValue>
-						</Path>
-						<Path>
-							<Id>1797000000126</Id>
-							<Name><![CDATA[pathQueue3]]></Name>
-							<X>574</X><Y>278</Y>
-							<Label><X>10</X><Y>0</Y></Label>
-							<PublicFlag>true</PublicFlag>
-							<PresentationFlag>true</PresentationFlag>
-							<ShowLabel>false</ShowLabel>
-							<DrawMode>SHAPE_DRAW_2D</DrawMode>
-							<Z>0</Z>
-							<LineColor>-7303024</LineColor>
-							<LineMaterial>null</LineMaterial>
-							<LineWidth>1</LineWidth>
-							<PathType>dashedLine</PathType>
-							<Width Class="UnitValue">
-								<Value Class="Double">1</Value>
-								<Unit Class="LengthUnits">METER</Unit>
-							</Width>
-							<Points>
-								<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
-								<Point><X>-25</X><Y>0</Y><Z>0</Z></Point>
-								<Point><X>25</X><Y>0</Y><Z>0</Z></Point>
-								<Point><X>236</X><Y>0</Y><Z>0</Z></Point>
-								<Point><X>211</X><Y>0</Y><Z>0</Z></Point>
-								<Point><X>261</X><Y>0</Y><Z>0</Z></Point>
-							</Points>
-							<Bidirectional>true</Bidirectional>
-							<SpeedLimit>false</SpeedLimit>
-							<SpeedLimitValue Class="CodeUnitValue">
-								<Code><![CDATA[10.0]]></Code>
-								<Unit Class="SpeedUnits">MPS</Unit>
-							</SpeedLimitValue>
-							<LimitNumberOfTransporters>false</LimitNumberOfTransporters>
-							<LimitNumberOfTransportersValue>10</LimitNumberOfTransportersValue>
-						</Path>
-							</Presentation>
-							<Z>0</Z>
-						</Network>
+				<Network>
+					<Id>1797000000123</Id>
+					<Name><![CDATA[gateNetwork]]></Name>
+					<X>0</X><Y>0</Y>
+					<Label><X>10</X><Y>0</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+
+			<Presentation>
+				<Path>
+					<Id>1797000000124</Id>
+					<Name><![CDATA[pathQueue1]]></Name>
+					<X>574</X><Y>146</Y>
+					<Label><X>10</X><Y>0</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<Z>0</Z>
+					<LineColor>-7303024</LineColor>
+					<LineMaterial>null</LineMaterial>
+					<LineWidth>1</LineWidth>
+					<PathType>dashedLine</PathType>
+					
+					<Width Class="UnitValue">
+						<Value Class="Double">1</Value>
+						<Unit Class="LengthUnits"><![CDATA[METER]]></Unit>
+					</Width>
+					<Points>
+						<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>-25</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>25</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>236</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>211</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>261</X><Y>0</Y><Z>0</Z></Point>
+					</Points>
+					<Bidirectional>true</Bidirectional>
+					<SpeedLimit>false</SpeedLimit>
+					<SpeedLimitValue Class="CodeUnitValue">
+						<Code><![CDATA[10.0]]></Code>
+						<Unit Class="SpeedUnits"><![CDATA[MPS]]></Unit>
+					</SpeedLimitValue>
+					<LimitNumberOfTransporters>false</LimitNumberOfTransporters>
+					<LimitNumberOfTransportersValue>10</LimitNumberOfTransportersValue>
+					
+
+				</Path>
+				<Path>
+					<Id>1797000000125</Id>
+					<Name><![CDATA[pathQueue2]]></Name>
+					<X>574</X><Y>212</Y>
+					<Label><X>10</X><Y>0</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<Z>0</Z>
+					<LineColor>-7303024</LineColor>
+					<LineMaterial>null</LineMaterial>
+					<LineWidth>1</LineWidth>
+					<PathType>dashedLine</PathType>
+					
+					<Width Class="UnitValue">
+						<Value Class="Double">1</Value>
+						<Unit Class="LengthUnits"><![CDATA[METER]]></Unit>
+					</Width>
+					<Points>
+						<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>-25</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>25</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>236</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>211</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>261</X><Y>0</Y><Z>0</Z></Point>
+					</Points>
+					<Bidirectional>true</Bidirectional>
+					<SpeedLimit>false</SpeedLimit>
+					<SpeedLimitValue Class="CodeUnitValue">
+						<Code><![CDATA[10.0]]></Code>
+						<Unit Class="SpeedUnits"><![CDATA[MPS]]></Unit>
+					</SpeedLimitValue>
+					<LimitNumberOfTransporters>false</LimitNumberOfTransporters>
+					<LimitNumberOfTransportersValue>10</LimitNumberOfTransportersValue>
+					
+
+				</Path>
+				<Path>
+					<Id>1797000000126</Id>
+					<Name><![CDATA[pathQueue3]]></Name>
+					<X>574</X><Y>278</Y>
+					<Label><X>10</X><Y>0</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<Z>0</Z>
+					<LineColor>-7303024</LineColor>
+					<LineMaterial>null</LineMaterial>
+					<LineWidth>1</LineWidth>
+					<PathType>dashedLine</PathType>
+					
+					<Width Class="UnitValue">
+						<Value Class="Double">1</Value>
+						<Unit Class="LengthUnits"><![CDATA[METER]]></Unit>
+					</Width>
+					<Points>
+						<Point><X>0</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>-25</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>25</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>236</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>211</X><Y>0</Y><Z>0</Z></Point>
+						<Point><X>261</X><Y>0</Y><Z>0</Z></Point>
+					</Points>
+					<Bidirectional>true</Bidirectional>
+					<SpeedLimit>false</SpeedLimit>
+					<SpeedLimitValue Class="CodeUnitValue">
+						<Code><![CDATA[10.0]]></Code>
+						<Unit Class="SpeedUnits"><![CDATA[MPS]]></Unit>
+					</SpeedLimitValue>
+					<LimitNumberOfTransporters>false</LimitNumberOfTransporters>
+					<LimitNumberOfTransportersValue>10</LimitNumberOfTransportersValue>
+					
+
+				</Path>
+			</Presentation>
+
+					<Z>0</Z>
+				</Network>
 				<PointNode>
 					<Id>1797000000127</Id>
 					<Name><![CDATA[nodeGate1]]></Name>
@@ -3336,14 +3660,14 @@ checkDrainComplete();]]></Action>
 					<ShowLabel>false</ShowLabel>
 					<DrawMode>SHAPE_DRAW_2D</DrawMode>
 					<Z>0</Z>
-					<FakeNode>false</FakeNode>
+					<FakeNode>false</FakeNode>	
 					<Lock>false</Lock>
 					<Color>-12566464</Color>
 					<Radius>1</Radius>
 					<SpeedLimit>false</SpeedLimit>
 					<SpeedLimitValue Class="UnitValue">
 						<Value Class="Double">10</Value>
-						<Unit Class="SpeedUnits">MPS</Unit>
+						<Unit Class="SpeedUnits"><![CDATA[MPS]]></Unit>
 					</SpeedLimitValue>
 				</PointNode>
 				<PointNode>
@@ -3356,14 +3680,14 @@ checkDrainComplete();]]></Action>
 					<ShowLabel>false</ShowLabel>
 					<DrawMode>SHAPE_DRAW_2D</DrawMode>
 					<Z>0</Z>
-					<FakeNode>false</FakeNode>
+					<FakeNode>false</FakeNode>	
 					<Lock>false</Lock>
 					<Color>-12566464</Color>
 					<Radius>1</Radius>
 					<SpeedLimit>false</SpeedLimit>
 					<SpeedLimitValue Class="UnitValue">
 						<Value Class="Double">10</Value>
-						<Unit Class="SpeedUnits">MPS</Unit>
+						<Unit Class="SpeedUnits"><![CDATA[MPS]]></Unit>
 					</SpeedLimitValue>
 				</PointNode>
 				<PointNode>
@@ -3376,14 +3700,14 @@ checkDrainComplete();]]></Action>
 					<ShowLabel>false</ShowLabel>
 					<DrawMode>SHAPE_DRAW_2D</DrawMode>
 					<Z>0</Z>
-					<FakeNode>false</FakeNode>
+					<FakeNode>false</FakeNode>	
 					<Lock>false</Lock>
 					<Color>-12566464</Color>
 					<Radius>1</Radius>
 					<SpeedLimit>false</SpeedLimit>
 					<SpeedLimitValue Class="UnitValue">
 						<Value Class="Double">10</Value>
-						<Unit Class="SpeedUnits">MPS</Unit>
+						<Unit Class="SpeedUnits"><![CDATA[MPS]]></Unit>
 					</SpeedLimitValue>
 				</PointNode>
 				<RoundedRectangle>
@@ -3886,153 +4210,155 @@ checkDrainComplete();]]></Action>
 					</Font>
 					<Alignment>LEFT</Alignment>
 				</Text>
-						<TimePlot>
-							<Id>1797000000152</Id>
-							<Name><![CDATA[queueHistoryPlot]]></Name>
-							<X>20</X><Y>355</Y>
-							<Label><X>0</X><Y>-10</Y></Label>
-							<PublicFlag>true</PublicFlag>
-							<PresentationFlag>true</PresentationFlag>
-							<ShowLabel>false</ShowLabel>
-							<DrawMode>SHAPE_DRAW_2D</DrawMode>
-							<AutoUpdate>true</AutoUpdate>
-							<RecurrenceProperties>
-								<Id>1797000000153</Id>
-								<OccurrenceAtTime>true</OccurrenceAtTime>
-								<OccurrenceDate>1796976000000</OccurrenceDate>
-								<OccurrenceTime Class="CodeUnitValue">
-									<Code><![CDATA[0]]></Code>
-									<Unit Class="TimeUnits"><![CDATA[SECOND]]></Unit>
-								</OccurrenceTime>
-								<RecurrenceCode Class="CodeUnitValue">
-									<Code><![CDATA[10]]></Code>
-									<Unit Class="TimeUnits"><![CDATA[SECOND]]></Unit>
-								</RecurrenceCode>
-							</RecurrenceProperties>
-							<EmbeddedIcon>false</EmbeddedIcon>
-							<Width>380</Width>
-							<Height>270</Height>
-							<BackgroundColor/>
-							<BorderColor/>
-							<ChartArea>
-								<XOffset>45</XOffset>
-								<YOffset>25</YOffset>
-								<Width>315</Width>
-								<Height>180</Height>
-								<BackgroundColor>-1</BackgroundColor>
-								<BorderColor>-16777216</BorderColor>
-								<GridColor>-12566464</GridColor>
-							</ChartArea>
-							<Legend>
-								<Place>SOUTH</Place>
-								<TextColor>-16777216</TextColor>
-								<Size>35</Size>
-							</Legend>
-							<Labels>
-								<HorLabelsPosition>DEFAULT</HorLabelsPosition>
-								<VerLabelsPosition>DEFAULT</VerLabelsPosition>
-								<TextColor>-12566464</TextColor>
-							</Labels>
-							<ShowLegend>true</ShowLegend>
-							<TimeWindowsMovementType>MOVEMENT_WITH_TIME</TimeWindowsMovementType>
-							<TimeWindowUnits>SECOND</TimeWindowUnits>
-							<VerScaleFromExpression><![CDATA[0]]></VerScaleFromExpression>
-							<VerScaleToExpression><![CDATA[10]]></VerScaleToExpression>
-							<VerScaleType>AUTO</VerScaleType>
-							<DrawLine>true</DrawLine>
-							<Interpolation>LINEAR</Interpolation>
-							<DatasetExpression>
-								<Title><![CDATA[Total Antrian (Lq)]]></Title>
-								<Id>1797000000154</Id>
-								<Expression><![CDATA[dsLq]]></Expression>
-								<Color>-14774017</Color>
-								<Expression2><![CDATA[getTotalQueueSize()]]></Expression2>
-								<Expression2Flag>true</Expression2Flag>
-								<PointStyle>NONE</PointStyle>
-								<LineWidth>2.0</LineWidth>
-							</DatasetExpression>
-							<SamplesToKeep>600</SamplesToKeep>
-							<TimeWindowExpression><![CDATA[3600]]></TimeWindowExpression>
-							<FillAreaUnderLine>true</FillAreaUnderLine>
-							<LabelFormat>MODEL_TIME_UNITS</LabelFormat>
-						</TimePlot>
-						<BarChart>
-							<Id>1797000000155</Id>
-							<Name><![CDATA[laneQueueBar]]></Name>
-							<X>420</X><Y>355</Y>
-							<Label><X>0</X><Y>-10</Y></Label>
-							<PublicFlag>true</PublicFlag>
-							<PresentationFlag>true</PresentationFlag>
-							<ShowLabel>false</ShowLabel>
-							<DrawMode>SHAPE_DRAW_2D</DrawMode>
-							<AutoUpdate>true</AutoUpdate>
-							<RecurrenceProperties>
-								<Id>1797000000156</Id>
-								<OccurrenceAtTime>true</OccurrenceAtTime>
-								<OccurrenceDate>1796976000000</OccurrenceDate>
-								<OccurrenceTime Class="CodeUnitValue">
-									<Code><![CDATA[0]]></Code>
-									<Unit Class="TimeUnits"><![CDATA[SECOND]]></Unit>
-								</OccurrenceTime>
-								<RecurrenceCode Class="CodeUnitValue">
-									<Code><![CDATA[2]]></Code>
-									<Unit Class="TimeUnits"><![CDATA[SECOND]]></Unit>
-								</RecurrenceCode>
-							</RecurrenceProperties>
-							<EmbeddedIcon>false</EmbeddedIcon>
-							<Width>240</Width>
-							<Height>270</Height>
-							<BackgroundColor/>
-							<BorderColor/>
-							<ChartArea>
-								<XOffset>40</XOffset>
-								<YOffset>25</YOffset>
-								<Width>180</Width>
-								<Height>175</Height>
-								<BackgroundColor>-1</BackgroundColor>
-								<BorderColor>-16777216</BorderColor>
-								<GridColor>-12566464</GridColor>
-							</ChartArea>
-							<Legend>
-								<Place>SOUTH</Place>
-								<TextColor>-16777216</TextColor>
-								<Size>45</Size>
-							</Legend>
-							<Labels>
-								<HorLabelsPosition>DEFAULT</HorLabelsPosition>
-								<VerLabelsPosition>DEFAULT</VerLabelsPosition>
-								<TextColor>-12566464</TextColor>
-							</Labels>
-							<ShowLegend>true</ShowLegend>
-							<DataItem>
-								<Id>1797000000157</Id>
-								<Expression><![CDATA[queueLane1.size()]]></Expression>
-								<Color>-26624</Color>
-								<Title><![CDATA[Jalur 1]]></Title>
-							</DataItem>
-							<DataItem>
-								<Id>1797000000158</Id>
-								<Expression><![CDATA[queueLane2.size()]]></Expression>
-								<Color>-14774017</Color>
-								<Title><![CDATA[Jalur 2]]></Title>
-							</DataItem>
-							<DataItem>
-								<Id>1797000000159</Id>
-								<Expression><![CDATA[queueLane3.size()]]></Expression>
-								<Color>-13395456</Color>
-								<Title><![CDATA[Jalur 3]]></Title>
-							</DataItem>
-							<ScaleFromExpression><![CDATA[0]]></ScaleFromExpression>
-							<ScaleToExpression><![CDATA[5]]></ScaleToExpression>
-							<ScaleType>AUTO</ScaleType>
-							<Bars>
-								<Direction>UP</Direction>
-								<RelativeWidth>0.75</RelativeWidth>
-							</Bars>
-						</BarChart>
-					</Presentation>
+    			<TimePlot>
+					<Id>1797000000152</Id>
+					<Name><![CDATA[queueHistoryPlot]]></Name>
+					<X>20</X><Y>355</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+					<AutoUpdate>true</AutoUpdate>
+					<RecurrenceProperties>
+						<Id>1797000000153</Id>
+						<OccurrenceAtTime>true</OccurrenceAtTime>
+						<OccurrenceDate>1796976000000</OccurrenceDate>
+						<OccurrenceTime Class="CodeUnitValue">
+							<Code><![CDATA[0]]></Code>
+							<Unit Class="TimeUnits"><![CDATA[SECOND]]></Unit>
+						</OccurrenceTime>
+						<RecurrenceCode Class="CodeUnitValue">
+							<Code><![CDATA[10]]></Code>
+							<Unit Class="TimeUnits"><![CDATA[SECOND]]></Unit>
+						</RecurrenceCode>
+					</RecurrenceProperties>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Width>380</Width>
+					<Height>270</Height>
+					<BackgroundColor/>
+					<BorderColor/>
+					<ChartArea>
+						<XOffset>45</XOffset>
+						<YOffset>25</YOffset>
+						<Width>315</Width>
+						<Height>180</Height>
+						<BackgroundColor>-1</BackgroundColor>
+						<BorderColor>-16777216</BorderColor>
+						<GridColor>-12566464</GridColor>
+					</ChartArea>
+					<Legend>
+						<Place>SOUTH</Place>
+						<TextColor>-16777216</TextColor>
+						<Size>35</Size>
+					</Legend>
+					<Labels>
+						<HorLabelsPosition>DEFAULT</HorLabelsPosition>
+						<VerLabelsPosition>DEFAULT</VerLabelsPosition>
+						<TextColor>-12566464</TextColor>
+					</Labels>
+					<ShowLegend>true</ShowLegend>
+					<TimeWindowsMovementType>MOVEMENT_WITH_TIME</TimeWindowsMovementType>		
+					<TimeWindowUnits>SECOND</TimeWindowUnits>
+					<VerScaleFromExpression><![CDATA[0]]></VerScaleFromExpression>
+					<VerScaleToExpression><![CDATA[10]]></VerScaleToExpression>
+					<VerScaleType>AUTO</VerScaleType>
+					<DrawLine>true</DrawLine>
+					<Interpolation>LINEAR</Interpolation>
+					<DatasetExpression>  
+						<Title><![CDATA[Total Antrian (Lq)]]></Title>
+					<Id>1797000000154</Id>
+					<Expression><![CDATA[dsLq]]></Expression>
+					<Color>-14774017</Color>
+					<Expression2><![CDATA[getTotalQueueSize()]]></Expression2>
+					<Expression2Flag>true</Expression2Flag>
+						<PointStyle>NONE</PointStyle>
+						<LineWidth>2.0</LineWidth>
+					</DatasetExpression>
+					<SamplesToKeep>600</SamplesToKeep>
+					<TimeWindowExpression><![CDATA[3600]]></TimeWindowExpression>
+					<FillAreaUnderLine>true</FillAreaUnderLine>
+					<LabelFormat>MODEL_TIME_UNITS</LabelFormat>
+    			</TimePlot>
+    			<BarChart>
+					<Id>1797000000155</Id>
+					<Name><![CDATA[laneQueueBar]]></Name>
+					<X>420</X><Y>355</Y>
+					<Label><X>0</X><Y>-10</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+					<AutoUpdate>true</AutoUpdate>
+					<RecurrenceProperties>
+						<Id>1797000000156</Id>
+						<OccurrenceAtTime>true</OccurrenceAtTime>
+						<OccurrenceDate>1796976000000</OccurrenceDate>
+						<OccurrenceTime Class="CodeUnitValue">
+							<Code><![CDATA[0]]></Code>
+							<Unit Class="TimeUnits"><![CDATA[SECOND]]></Unit>
+						</OccurrenceTime>
+						<RecurrenceCode Class="CodeUnitValue">
+							<Code><![CDATA[2]]></Code>
+							<Unit Class="TimeUnits"><![CDATA[SECOND]]></Unit>
+						</RecurrenceCode>
+					</RecurrenceProperties>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Width>240</Width>
+					<Height>270</Height>
+					<BackgroundColor/>
+					<BorderColor/>
+					<ChartArea>
+						<XOffset>40</XOffset>
+						<YOffset>25</YOffset>
+						<Width>180</Width>
+						<Height>175</Height>
+						<BackgroundColor>-1</BackgroundColor>
+						<BorderColor>-16777216</BorderColor>
+						<GridColor>-12566464</GridColor>
+					</ChartArea>
+					<Legend>
+						<Place>SOUTH</Place>
+						<TextColor>-16777216</TextColor>
+						<Size>45</Size>
+					</Legend>
+					<Labels>
+						<HorLabelsPosition>DEFAULT</HorLabelsPosition>
+						<VerLabelsPosition>DEFAULT</VerLabelsPosition>
+						<TextColor>-12566464</TextColor>
+					</Labels>
+					<ShowLegend>true</ShowLegend>
+					<DataItem>
+					<Id>1797000000157</Id>
+					<Expression><![CDATA[queueLane1.size()]]></Expression>
+					<Color>-26624</Color>
+						<Title><![CDATA[Jalur 1]]></Title>
+					</DataItem>
+					<DataItem>
+					<Id>1797000000158</Id>
+					<Expression><![CDATA[queueLane2.size()]]></Expression>
+					<Color>-14774017</Color>
+						<Title><![CDATA[Jalur 2]]></Title>
+					</DataItem>
+					<DataItem>
+					<Id>1797000000159</Id>
+					<Expression><![CDATA[queueLane3.size()]]></Expression>
+					<Color>-13395456</Color>
+						<Title><![CDATA[Jalur 3]]></Title>
+					</DataItem>
+					<ScaleFromExpression><![CDATA[0]]></ScaleFromExpression>
+					<ScaleToExpression><![CDATA[5]]></ScaleToExpression>
+					<ScaleType>AUTO</ScaleType>
+					<Bars>
+						<Direction>UP</Direction>
+						<RelativeWidth>0.75</RelativeWidth>
+					</Bars>
+    			</BarChart>
+			</Presentation>
+
 				</Level>
 			</Presentation>
+
 		</ActiveObjectClass>
 	</ActiveObjectClasses>
 	<DifferentialEquationsMethod>EULER</DifferentialEquationsMethod>
@@ -4043,10 +4369,12 @@ checkDrainComplete();]]></Action>
 	<RelativeAccuracy>1.0E-5</RelativeAccuracy>
 	<TimeAccuracy>1.0E-5</TimeAccuracy>
 	<Frame>
+		<Id>0</Id>
 		<Width>1000</Width>
 		<Height>650</Height>
 	</Frame>
 	<Database>
+		<Id>0</Id>
 		<Logging>false</Logging>
 		<AutoExport>false</AutoExport>
 		<ShutdownCompact>false</ShutdownCompact>
@@ -4055,16 +4383,17 @@ checkDrainComplete();]]></Action>
 		<ExportSettings>
 		</ExportSettings>
 	</Database>
+
 	<RunConfiguration ActiveObjectClassId="1797000000005">
 		<Id>1797000000160</Id>
 		<Name><![CDATA[RunConfiguration]]></Name>
 		<MaximumMemory>512</MaximumMemory>
 		<ModelTimeProperties>
 			<StopOption><![CDATA[Never]]></StopOption>
-			<InitialDate><![CDATA[1796947200000]]></InitialDate>
-			<InitialTime><![CDATA[0.0]]></InitialTime>
-			<FinalDate><![CDATA[1796950800000]]></FinalDate>
-			<FinalTime><![CDATA[3600.0]]></FinalTime>
+			<InitialDate><![CDATA[1796947200000]]></InitialDate>	
+			<InitialTime><![CDATA[0.0]]></InitialTime>	
+			<FinalDate><![CDATA[1796950800000]]></FinalDate>	
+			<FinalTime><![CDATA[3600.0]]></FinalTime>	
 		</ModelTimeProperties>
 		<AnimationProperties>
 			<StopNever>true</StopNever>
@@ -4074,7 +4403,7 @@ checkDrainComplete();]]></Action>
 			<EnableDeveloperPanel>false</EnableDeveloperPanel>
 			<ShowDeveloperPanelOnStart>false</ShowDeveloperPanelOnStart>
 		</AnimationProperties>
-		<Inputs>
+		<Inputs>		
 		</Inputs>
 		<Outputs>
 		</Outputs>
@@ -4084,13 +4413,13 @@ checkDrainComplete();]]></Action>
 		<SimulationExperiment ActiveObjectClassId="1797000000005">
 			<Id>1797000000063</Id>
 			<Name><![CDATA[Simulation]]></Name>
-			<CommandLineArguments />
+			<CommandLineArguments><![CDATA[]]></CommandLineArguments>
 			<MaximumMemory>512</MaximumMemory>
 			<RandomNumberGenerationType>fixedSeed</RandomNumberGenerationType>
 			<CustomGeneratorCode>new Random()</CustomGeneratorCode>
 			<SeedValue>20261006</SeedValue>
 			<SelectionModeForSimultaneousEvents>LIFO</SelectionModeForSimultaneousEvents>
-			<VmArgs />
+			<VmArgs><![CDATA[]]></VmArgs>
 			<LoadRootFromSnapshot>false</LoadRootFromSnapshot>
 			<Variables>
 				<Variable Class="PlainVariable">
@@ -4102,7 +4431,7 @@ checkDrainComplete();]]></Action>
 					<PresentationFlag>true</PresentationFlag>
 					<ShowLabel>true</ShowLabel>
 					<Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
-						<Type><![CDATA[double]]></Type>
+						<Type><![CDATA[double]]></Type>        
 						<InitialValue Class="CodeValue">
 							<Code><![CDATA[2.0]]></Code>
 						</InitialValue>
@@ -4117,7 +4446,7 @@ checkDrainComplete();]]></Action>
 					<PresentationFlag>true</PresentationFlag>
 					<ShowLabel>true</ShowLabel>
 					<Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
-						<Type><![CDATA[double]]></Type>
+						<Type><![CDATA[double]]></Type>        
 						<InitialValue Class="CodeValue">
 							<Code><![CDATA[0.0]]></Code>
 						</InitialValue>
@@ -4132,13 +4461,14 @@ checkDrainComplete();]]></Action>
 					<PresentationFlag>true</PresentationFlag>
 					<ShowLabel>true</ShowLabel>
 					<Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
-						<Type><![CDATA[double]]></Type>
+						<Type><![CDATA[double]]></Type>        
 						<InitialValue Class="CodeValue">
 							<Code><![CDATA[1.0]]></Code>
 						</InitialValue>
 					</Properties>
 				</Variable>
 			</Variables>
+
 			<Presentation>
 				<Rectangle>
 					<Id>1797000000164</Id>
@@ -4248,7 +4578,7 @@ checkDrainComplete();]]></Action>
 					<Alignment>LEFT</Alignment>
 				</Text>
 				<Control Type="Slider">
-					<EmbeddedIcon>false</EmbeddedIcon>
+				 	<EmbeddedIcon>false</EmbeddedIcon>				
 					<Id>1797000000169</Id>
 					<Name><![CDATA[sliderCell]]></Name>
 					<X>50</X><Y>178</Y>
@@ -4256,9 +4586,9 @@ checkDrainComplete();]]></Action>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
 					<ShowLabel>false</ShowLabel>
-					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
 					<BasicProperties Width="340" Height="30">
-						<EmbeddedIcon>false</EmbeddedIcon>
+                        <EmbeddedIcon>false</EmbeddedIcon>	
 						<Enabled>true</Enabled>
 						<EnableExpression><![CDATA[getEngine().getState() == Engine.IDLE]]></EnableExpression>
 					</BasicProperties>
@@ -4336,7 +4666,7 @@ checkDrainComplete();]]></Action>
 					<Alignment>LEFT</Alignment>
 				</Text>
 				<Control Type="Slider">
-					<EmbeddedIcon>false</EmbeddedIcon>
+				 	<EmbeddedIcon>false</EmbeddedIcon>				
 					<Id>1797000000173</Id>
 					<Name><![CDATA[sliderScenario]]></Name>
 					<X>50</X><Y>283</Y>
@@ -4344,9 +4674,9 @@ checkDrainComplete();]]></Action>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
 					<ShowLabel>false</ShowLabel>
-					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
 					<BasicProperties Width="340" Height="30">
-						<EmbeddedIcon>false</EmbeddedIcon>
+                        <EmbeddedIcon>false</EmbeddedIcon>	
 						<Enabled>true</Enabled>
 						<EnableExpression><![CDATA[getEngine().getState() == Engine.IDLE]]></EnableExpression>
 					</BasicProperties>
@@ -4424,7 +4754,7 @@ checkDrainComplete();]]></Action>
 					<Alignment>LEFT</Alignment>
 				</Text>
 				<Control Type="Slider">
-					<EmbeddedIcon>false</EmbeddedIcon>
+				 	<EmbeddedIcon>false</EmbeddedIcon>				
 					<Id>1797000000177</Id>
 					<Name><![CDATA[sliderMult]]></Name>
 					<X>50</X><Y>388</Y>
@@ -4432,9 +4762,9 @@ checkDrainComplete();]]></Action>
 					<PublicFlag>true</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
 					<ShowLabel>false</ShowLabel>
-					<DrawMode>SHAPE_DRAW_2D</DrawMode>
+					<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
 					<BasicProperties Width="340" Height="30">
-						<EmbeddedIcon>false</EmbeddedIcon>
+                        <EmbeddedIcon>false</EmbeddedIcon>	
 						<Enabled>true</Enabled>
 						<EnableExpression><![CDATA[getEngine().getState() == Engine.IDLE]]></EnableExpression>
 					</BasicProperties>
@@ -4480,6 +4810,7 @@ Eksperimen Multi-Run:
 					<Alignment>LEFT</Alignment>
 				</Text>
 			</Presentation>
+
 			<Parameters>
 				<Parameter>
 					<ParameterName><![CDATA[cellIndex]]></ParameterName>
@@ -4541,16 +4872,14 @@ Eksperimen Multi-Run:
 			</ModelTimeProperties>
 			<BypassInitialScreen>false</BypassInitialScreen>
 		</SimulationExperiment>
-
-		<!--   =========   Parameter Variation Experiment   ========  -->
+		<!--   =========  Parameter Variation Experiment   ========  -->
 		<ParamVariationExperiment ActiveObjectClassId="1797000000005">
 			<Id>1797000000064</Id>
 			<Name><![CDATA[ScenarioComparison]]></Name>
 			<Description><![CDATA[Eksperimen ScenarioComparison untuk model gerbang tap-out Karcis vs RFID. Total iterasi: 900. Hasil dicetak ke Console dan diekspor ke hasil_anylogic_skenario.csv. Untuk mengubah jumlah replikasi, ubah rentang parameter repIndex (To = N_rep - 1).]]></Description>
-			<ClientAreaTopLeft><X>0</X><Y>0</Y></ClientAreaTopLeft>
 			<Import><![CDATA[import java.util.*; import java.io.*;]]></Import>
-			<CommandLineArguments />
-			<MaximumMemory>512</MaximumMemory>
+			<CommandLineArguments><![CDATA[]]></CommandLineArguments>
+			<MaximumMemory>1024</MaximumMemory>
 			<RandomNumberGenerationType>randomSeed</RandomNumberGenerationType>
 			<CustomGeneratorCode>new Random()</CustomGeneratorCode>
 			<BeforeEachExperimentRunCode><![CDATA[completedRuns = 0;
@@ -4564,7 +4893,7 @@ statsMap.clear();]]></BeforeEachExperimentRunCode>
 }]]></AfterSimulationRunCode>
 			<SeedValue>20261006</SeedValue>
 			<SelectionModeForSimultaneousEvents>LIFO</SelectionModeForSimultaneousEvents>
-			<VmArgs />
+			<VmArgs><![CDATA[]]></VmArgs>
 			<LoadRootFromSnapshot>false</LoadRootFromSnapshot>
 			<Variables>
 				<Variable Class="PlainVariable">
@@ -4576,7 +4905,7 @@ statsMap.clear();]]></BeforeEachExperimentRunCode>
 					<PresentationFlag>true</PresentationFlag>
 					<ShowLabel>true</ShowLabel>
 					<Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
-						<Type><![CDATA[int]]></Type>
+						<Type><![CDATA[int]]></Type>        
 						<InitialValue Class="CodeValue">
 							<Code><![CDATA[0]]></Code>
 						</InitialValue>
@@ -4591,7 +4920,7 @@ statsMap.clear();]]></BeforeEachExperimentRunCode>
 					<PresentationFlag>true</PresentationFlag>
 					<ShowLabel>true</ShowLabel>
 					<Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
-						<Type><![CDATA[java.util.LinkedHashMap<String, java.util.ArrayList<double[]>>]]></Type>
+						<Type><![CDATA[java.util.LinkedHashMap<String, java.util.ArrayList<double[]>>]]></Type>        
 						<InitialValue Class="CodeValue">
 							<Code><![CDATA[new java.util.LinkedHashMap<>()]]></Code>
 						</InitialValue>
@@ -4639,7 +4968,6 @@ list.add(new double[] {
 					<PublicFlag>false</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
 					<ShowLabel>true</ShowLabel>
-
 					<Body><![CDATA[traceln("========================================================================================");
 traceln("RINGKASAN HASIL ANYLOGIC: hasil_anylogic_skenario.csv");
 traceln("Sel        | Skenario    | Rep | Wq_mean | Wq_p95 | W_mean | Lq_avg | Util  | Overtime");
@@ -4687,6 +5015,7 @@ try {
 }]]></Body>
 				</Function>
 			</Functions>
+
 			<Presentation>
 				<Rectangle>
 					<Id>1797000000069</Id>
@@ -4802,31 +5131,32 @@ Indeks Skenario: 0=As-Is, 1=Full RFID, 2=Full Karcis]]></Text>
 					<Alignment>LEFT</Alignment>
 				</Text>
 			</Presentation>
+
 			<AllowParallelEvaluations>true</AllowParallelEvaluations>
 			<UseFreeformParameters>false</UseFreeformParameters>
 			<NumberOfRuns>900</NumberOfRuns>
-			<FreeformParamValue>
+			<FreeformParamValue>	
 				<Id>1797000000008</Id>
 			</FreeformParamValue>
-			<FreeformParamValue>
+			<FreeformParamValue>	
 				<Id>1797000000009</Id>
 			</FreeformParamValue>
-			<FreeformParamValue>
+			<FreeformParamValue>	
 				<Id>1797000000010</Id>
 			</FreeformParamValue>
-			<FreeformParamValue>
+			<FreeformParamValue>	
 				<Id>1797000000011</Id>
 			</FreeformParamValue>
-			<FreeformParamValue>
+			<FreeformParamValue>	
 				<Id>1797000000012</Id>
 			</FreeformParamValue>
-			<FreeformParamValue>
+			<FreeformParamValue>	
 				<Id>1797000000013</Id>
 			</FreeformParamValue>
-			<FreeformParamValue>
+			<FreeformParamValue>	
 				<Id>1797000000014</Id>
 			</FreeformParamValue>
-			<RangeVariationParamValue>
+			<RangeVariationParamValue>	
 				<Id>1797000000008</Id>
 				<Type>RANGE</Type>
 				<From Class="CodeValue">
@@ -4839,7 +5169,7 @@ Indeks Skenario: 0=As-Is, 1=Full RFID, 2=Full Karcis]]></Text>
 					<Code><![CDATA[1]]></Code>
 				</Step>
 			</RangeVariationParamValue>
-			<RangeVariationParamValue>
+			<RangeVariationParamValue>	
 				<Id>1797000000009</Id>
 				<Type>RANGE</Type>
 				<From Class="CodeValue">
@@ -4852,35 +5182,35 @@ Indeks Skenario: 0=As-Is, 1=Full RFID, 2=Full Karcis]]></Text>
 					<Code><![CDATA[1]]></Code>
 				</Step>
 			</RangeVariationParamValue>
-			<RangeVariationParamValue>
+			<RangeVariationParamValue>	
 				<Id>1797000000010</Id>
 				<Type>FIXED</Type>
 				<Expression Class="CodeValue">
 					<Code><![CDATA[1.0]]></Code>
 				</Expression>
 			</RangeVariationParamValue>
-			<RangeVariationParamValue>
+			<RangeVariationParamValue>	
 				<Id>1797000000011</Id>
 				<Type>FIXED</Type>
 				<Expression Class="CodeValue">
 					<Code><![CDATA[3600.0]]></Code>
 				</Expression>
 			</RangeVariationParamValue>
-			<RangeVariationParamValue>
+			<RangeVariationParamValue>	
 				<Id>1797000000012</Id>
 				<Type>FIXED</Type>
 				<Expression Class="CodeValue">
 					<Code><![CDATA[60.0]]></Code>
 				</Expression>
 			</RangeVariationParamValue>
-			<RangeVariationParamValue>
+			<RangeVariationParamValue>	
 				<Id>1797000000013</Id>
 				<Type>FIXED</Type>
 				<Expression Class="CodeValue">
 					<Code><![CDATA[0]]></Code>
 				</Expression>
 			</RangeVariationParamValue>
-			<RangeVariationParamValue>
+			<RangeVariationParamValue>	
 				<Id>1797000000014</Id>
 				<Type>RANGE</Type>
 				<From Class="CodeValue">
@@ -4895,10 +5225,10 @@ Indeks Skenario: 0=As-Is, 1=Full RFID, 2=Full Karcis]]></Text>
 			</RangeVariationParamValue>
 			<ModelTimeProperties>
 				<StopOption><![CDATA[Never]]></StopOption>
-				<InitialDate><![CDATA[1796947200000]]></InitialDate>
-				<InitialTime><![CDATA[0.0]]></InitialTime>
-				<FinalDate><![CDATA[1796950800000]]></FinalDate>
-				<FinalTime><![CDATA[3600.0]]></FinalTime>
+				<InitialDate><![CDATA[1796947200000]]></InitialDate>	
+				<InitialTime><![CDATA[0.0]]></InitialTime>	
+				<FinalDate><![CDATA[1796950800000]]></FinalDate>	
+				<FinalTime><![CDATA[3600.0]]></FinalTime>	
 			</ModelTimeProperties>
 			<PresentationProperties>
 				<EnableZoomAndPanning>true</EnableZoomAndPanning>
@@ -4914,19 +5244,17 @@ Indeks Skenario: 0=As-Is, 1=Full RFID, 2=Full Karcis]]></Text>
 				<MaximumReplication>10</MaximumReplication>
 				<ConfidenceLevel>LEVEL_95</ConfidenceLevel>
 				<ErrorPercent>0.5</ErrorPercent>
-				<ExpressionForConfidenceComputation>0</ExpressionForConfidenceComputation>
+				<ExpressionForConfidenceComputation><![CDATA[0]]></ExpressionForConfidenceComputation>
 			</ReplicationsProperties>
 		</ParamVariationExperiment>
-
-		<!--   =========   Parameter Variation Experiment   ========  -->
+		<!--   =========  Parameter Variation Experiment   ========  -->
 		<ParamVariationExperiment ActiveObjectClassId="1797000000005">
 			<Id>1797000000074</Id>
 			<Name><![CDATA[SensitivityAnalysis]]></Name>
 			<Description><![CDATA[Eksperimen SensitivityAnalysis untuk model gerbang tap-out Karcis vs RFID. Total iterasi: 450. Hasil dicetak ke Console dan diekspor ke hasil_anylogic_sensitivitas.csv. Untuk mengubah jumlah replikasi, ubah rentang parameter repIndex (To = N_rep - 1).]]></Description>
-			<ClientAreaTopLeft><X>0</X><Y>0</Y></ClientAreaTopLeft>
 			<Import><![CDATA[import java.util.*; import java.io.*;]]></Import>
-			<CommandLineArguments />
-			<MaximumMemory>512</MaximumMemory>
+			<CommandLineArguments><![CDATA[]]></CommandLineArguments>
+			<MaximumMemory>1024</MaximumMemory>
 			<RandomNumberGenerationType>randomSeed</RandomNumberGenerationType>
 			<CustomGeneratorCode>new Random()</CustomGeneratorCode>
 			<BeforeEachExperimentRunCode><![CDATA[completedRuns = 0;
@@ -4940,7 +5268,7 @@ statsMap.clear();]]></BeforeEachExperimentRunCode>
 }]]></AfterSimulationRunCode>
 			<SeedValue>20261006</SeedValue>
 			<SelectionModeForSimultaneousEvents>LIFO</SelectionModeForSimultaneousEvents>
-			<VmArgs />
+			<VmArgs><![CDATA[]]></VmArgs>
 			<LoadRootFromSnapshot>false</LoadRootFromSnapshot>
 			<Variables>
 				<Variable Class="PlainVariable">
@@ -4952,7 +5280,7 @@ statsMap.clear();]]></BeforeEachExperimentRunCode>
 					<PresentationFlag>true</PresentationFlag>
 					<ShowLabel>true</ShowLabel>
 					<Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
-						<Type><![CDATA[int]]></Type>
+						<Type><![CDATA[int]]></Type>        
 						<InitialValue Class="CodeValue">
 							<Code><![CDATA[0]]></Code>
 						</InitialValue>
@@ -4967,7 +5295,7 @@ statsMap.clear();]]></BeforeEachExperimentRunCode>
 					<PresentationFlag>true</PresentationFlag>
 					<ShowLabel>true</ShowLabel>
 					<Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
-						<Type><![CDATA[java.util.LinkedHashMap<String, java.util.ArrayList<double[]>>]]></Type>
+						<Type><![CDATA[java.util.LinkedHashMap<String, java.util.ArrayList<double[]>>]]></Type>        
 						<InitialValue Class="CodeValue">
 							<Code><![CDATA[new java.util.LinkedHashMap<>()]]></Code>
 						</InitialValue>
@@ -5015,7 +5343,6 @@ list.add(new double[] {
 					<PublicFlag>false</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
 					<ShowLabel>true</ShowLabel>
-
 					<Body><![CDATA[traceln("========================================================================================");
 traceln("RINGKASAN HASIL ANYLOGIC: hasil_anylogic_sensitivitas.csv");
 traceln("Sel        | Skenario    | Mult | Rep | Wq_mean | Wq_p95 | W_mean | Lq_avg | Util  | Overtime");
@@ -5063,6 +5390,7 @@ try {
 }]]></Body>
 				</Function>
 			</Functions>
+
 			<Presentation>
 				<Rectangle>
 					<Id>1797000000079</Id>
@@ -5178,38 +5506,39 @@ Indeks Skenario: 0=As-Is, 1=Full RFID, 2=Full Karcis]]></Text>
 					<Alignment>LEFT</Alignment>
 				</Text>
 			</Presentation>
+
 			<AllowParallelEvaluations>true</AllowParallelEvaluations>
 			<UseFreeformParameters>false</UseFreeformParameters>
 			<NumberOfRuns>450</NumberOfRuns>
-			<FreeformParamValue>
+			<FreeformParamValue>	
 				<Id>1797000000008</Id>
 			</FreeformParamValue>
-			<FreeformParamValue>
+			<FreeformParamValue>	
 				<Id>1797000000009</Id>
 			</FreeformParamValue>
-			<FreeformParamValue>
+			<FreeformParamValue>	
 				<Id>1797000000010</Id>
 			</FreeformParamValue>
-			<FreeformParamValue>
+			<FreeformParamValue>	
 				<Id>1797000000011</Id>
 			</FreeformParamValue>
-			<FreeformParamValue>
+			<FreeformParamValue>	
 				<Id>1797000000012</Id>
 			</FreeformParamValue>
-			<FreeformParamValue>
+			<FreeformParamValue>	
 				<Id>1797000000013</Id>
 			</FreeformParamValue>
-			<FreeformParamValue>
+			<FreeformParamValue>	
 				<Id>1797000000014</Id>
 			</FreeformParamValue>
-			<RangeVariationParamValue>
+			<RangeVariationParamValue>	
 				<Id>1797000000008</Id>
 				<Type>FIXED</Type>
 				<Expression Class="CodeValue">
 					<Code><![CDATA[2]]></Code>
 				</Expression>
 			</RangeVariationParamValue>
-			<RangeVariationParamValue>
+			<RangeVariationParamValue>	
 				<Id>1797000000009</Id>
 				<Type>RANGE</Type>
 				<From Class="CodeValue">
@@ -5222,7 +5551,7 @@ Indeks Skenario: 0=As-Is, 1=Full RFID, 2=Full Karcis]]></Text>
 					<Code><![CDATA[1]]></Code>
 				</Step>
 			</RangeVariationParamValue>
-			<RangeVariationParamValue>
+			<RangeVariationParamValue>	
 				<Id>1797000000010</Id>
 				<Type>RANGE</Type>
 				<From Class="CodeValue">
@@ -5235,28 +5564,28 @@ Indeks Skenario: 0=As-Is, 1=Full RFID, 2=Full Karcis]]></Text>
 					<Code><![CDATA[0.2]]></Code>
 				</Step>
 			</RangeVariationParamValue>
-			<RangeVariationParamValue>
+			<RangeVariationParamValue>	
 				<Id>1797000000011</Id>
 				<Type>FIXED</Type>
 				<Expression Class="CodeValue">
 					<Code><![CDATA[3600.0]]></Code>
 				</Expression>
 			</RangeVariationParamValue>
-			<RangeVariationParamValue>
+			<RangeVariationParamValue>	
 				<Id>1797000000012</Id>
 				<Type>FIXED</Type>
 				<Expression Class="CodeValue">
 					<Code><![CDATA[60.0]]></Code>
 				</Expression>
 			</RangeVariationParamValue>
-			<RangeVariationParamValue>
+			<RangeVariationParamValue>	
 				<Id>1797000000013</Id>
 				<Type>FIXED</Type>
 				<Expression Class="CodeValue">
 					<Code><![CDATA[0]]></Code>
 				</Expression>
 			</RangeVariationParamValue>
-			<RangeVariationParamValue>
+			<RangeVariationParamValue>	
 				<Id>1797000000014</Id>
 				<Type>RANGE</Type>
 				<From Class="CodeValue">
@@ -5271,10 +5600,10 @@ Indeks Skenario: 0=As-Is, 1=Full RFID, 2=Full Karcis]]></Text>
 			</RangeVariationParamValue>
 			<ModelTimeProperties>
 				<StopOption><![CDATA[Never]]></StopOption>
-				<InitialDate><![CDATA[1796947200000]]></InitialDate>
-				<InitialTime><![CDATA[0.0]]></InitialTime>
-				<FinalDate><![CDATA[1796950800000]]></FinalDate>
-				<FinalTime><![CDATA[3600.0]]></FinalTime>
+				<InitialDate><![CDATA[1796947200000]]></InitialDate>	
+				<InitialTime><![CDATA[0.0]]></InitialTime>	
+				<FinalDate><![CDATA[1796950800000]]></FinalDate>	
+				<FinalTime><![CDATA[3600.0]]></FinalTime>	
 			</ModelTimeProperties>
 			<PresentationProperties>
 				<EnableZoomAndPanning>true</EnableZoomAndPanning>
@@ -5290,22 +5619,22 @@ Indeks Skenario: 0=As-Is, 1=Full RFID, 2=Full Karcis]]></Text>
 				<MaximumReplication>10</MaximumReplication>
 				<ConfidenceLevel>LEVEL_95</ConfidenceLevel>
 				<ErrorPercent>0.5</ErrorPercent>
-				<ExpressionForConfidenceComputation>0</ExpressionForConfidenceComputation>
+				<ExpressionForConfidenceComputation><![CDATA[0]]></ExpressionForConfidenceComputation>
 			</ReplicationsProperties>
-		</ParamVariationExperiment>
+		</ParamVariationExperiment>	
 	</Experiments>
-	<RequiredLibraryReference>
+    <RequiredLibraryReference>
 		<LibraryName><![CDATA[com.anylogic.libraries.processmodeling]]></LibraryName>
 		<VersionMajor>8</VersionMajor>
 		<VersionMinor>0</VersionMinor>
 		<VersionBuild>5</VersionBuild>
-	</RequiredLibraryReference>
-	<RequiredLibraryReference>
+    </RequiredLibraryReference>
+    <RequiredLibraryReference>
 		<LibraryName><![CDATA[com.anylogic.libraries.modules.markup_descriptors]]></LibraryName>
 		<VersionMajor>1</VersionMajor>
 		<VersionMinor>0</VersionMinor>
 		<VersionBuild>0</VersionBuild>
-	</RequiredLibraryReference>
+    </RequiredLibraryReference>
 </Model>
 <ConvertersApplied>
 	<Uuid>9f7858c9-b2c8-4ead-9244-fd08833f642b</Uuid>
@@ -5379,5 +5708,10 @@ Indeks Skenario: 0=As-Is, 1=Full RFID, 2=Full Karcis]]></Text>
 	<Uuid>af233c46-2e37-4dd0-a79f-cc6184140b1c</Uuid>
 	<Uuid>53a0a65d-9a11-4cd9-8e3a-c6852af4d6e3</Uuid>
 	<Uuid>01593659-ae66-4c89-b2b6-9a95d1c1f509</Uuid>
+	<Uuid>fccc4414-d4e7-4acb-ae6c-7d532ea8e75d</Uuid>
+	<Uuid>37cc61a6-f5bb-4dab-9a72-172814b4b6b6</Uuid>
+	<Uuid>26c21601-4735-4dcf-874e-e69c9ac02a49</Uuid>
+	<Uuid>3316cdd0-177c-5678-9e88-dd8b95313335</Uuid>
+	<Uuid>6cb32f55-6bef-431e-a8d8-746f19c25091</Uuid>
 </ConvertersApplied>
 </AnyLogicWorkspace>

@@ -1,0 +1,1 @@
+Main.SCENARIO_NAMES[(int) Math.max(0, Math.min(2, Math.round(selScenario)))]

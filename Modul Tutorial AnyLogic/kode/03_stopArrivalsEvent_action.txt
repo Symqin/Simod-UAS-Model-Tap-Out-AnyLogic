@@ -1,0 +1,3 @@
+arrivalsClosed = true;
+sourceArrivals.set_rate(0.0, PER_SECOND);
+checkDrainComplete();

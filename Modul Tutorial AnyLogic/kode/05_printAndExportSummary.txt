@@ -1,0 +1,45 @@
+traceln("========================================================================================");
+traceln("RINGKASAN HASIL ANYLOGIC: hasil_anylogic_skenario.csv");
+traceln("Sel        | Skenario    | Rep | Wq_mean | Wq_p95 | W_mean | Lq_avg | Util  | Overtime");
+traceln("----------------------------------------------------------------------------------------");
+StringBuilder csv = new StringBuilder();
+csv.append("sel,skenario,n_rep,Wq_mean,Wq_ci95,Wq_p95_mean,W_mean,Lq_avg_mean,util_mean,overtime_s_mean,n_arrivals_mean").append("\n");
+for (java.util.Map.Entry<String, java.util.ArrayList<double[]>> entry : statsMap.entrySet()) {
+    String[] parts = entry.getKey().split("\\|");
+    java.util.ArrayList<double[]> rows = entry.getValue();
+    int n = rows.size();
+    double[] m = new double[7];
+    double[] ci = new double[7];
+    for (int k = 0; k < 7; k++) {
+        double sum = 0.0;
+        int valid = 0;
+        for (double[] row : rows) {
+            if (!Double.isNaN(row[k])) { sum += row[k]; valid++; }
+        }
+        m[k] = valid > 0 ? sum / valid : Double.NaN;
+        if (valid > 1) {
+            double ss = 0.0;
+            for (double[] row : rows) {
+                if (!Double.isNaN(row[k])) {
+                    double d = row[k] - m[k];
+                    ss += d * d;
+                }
+            }
+            double sd = Math.sqrt(ss / (valid - 1));
+            ci[k] = 1.96 * sd / Math.sqrt(valid);
+        } else {
+            ci[k] = Double.NaN;
+        }
+    }
+    traceln(String.format(java.util.Locale.US, "%-10s | %-11s | %3d | %7.2f | %6.2f | %6.2f | %6.3f | %4.1f%% | %8.1f", parts[0], parts[1], n, m[0], m[1], m[2], m[3], 100.0 * m[4], m[5]));
+    csv.append(String.format(java.util.Locale.US, "%s,%s,%d,%.4f,%.4f,%.4f,%.4f,%.4f,%.4f,%.4f,%.2f", parts[0], parts[1], n, m[0], ci[0], m[1], m[2], m[3], m[4], m[5], m[6])).append("\n");
+}
+traceln("========================================================================================");
+try {
+    java.io.PrintWriter pw = new java.io.PrintWriter(new java.io.FileWriter("hasil_anylogic_skenario.csv"));
+    pw.print(csv.toString());
+    pw.close();
+    traceln("File CSV berhasil ditulis: " + new java.io.File("hasil_anylogic_skenario.csv").getAbsolutePath());
+} catch (Exception e) {
+    traceln("Gagal menulis CSV: " + e.getMessage());
+}

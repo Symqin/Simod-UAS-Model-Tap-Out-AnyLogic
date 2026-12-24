@@ -1,0 +1,532 @@
+// Variabel hasil (diisi otomatis saat simulasi selesai)
+public double wqMean = 0.0, wqP95 = 0.0, wqMax = 0.0, pWaitGt0 = 0.0, pWaitGtThr = 0.0, wMean = 0.0, wP95 = 0.0, lqAvg = 0.0, lqMax = 0.0, utilMean = 0.0, loadMean = 0.0, overtimeS = 0.0;
+public double wqMeanKarcis = Double.NaN, wqMeanRfid = Double.NaN, utilKarcis = Double.NaN, utilRfid = Double.NaN, lqAvgKarcis = Double.NaN, lqAvgRfid = Double.NaN;
+
+// =========================================================================
+// Data Parameter Sel & Model Waktu Layanan (diturunkan dari input_models.json)
+// =========================================================================
+public static final String[] CELL_NAMES = new String[] { "Selasa-S1", "Selasa-S2", "Selasa-S3", "Rabu-S1", "Rabu-S2", "Rabu-S3" };
+public static final int[] CELL_LANES_K = new int[] { 1, 1, 2, 1, 1, 2 };
+public static final int[] CELL_LANES_R = new int[] { 1, 1, 1, 1, 1, 1 };
+public static final double[] CELL_RATE_PER_HOUR = new double[] { 116.0, 237.0, 533.0, 104.0, 342.0, 175.0 };
+public static final double[] CELL_P_RFID = new double[] { 0.3621, 0.3418, 0.3659, 0.2981, 0.386, 0.3029 };
+public static final String[] SCENARIO_NAMES = new String[] { "As-Is", "Full RFID", "Full Karcis" };
+public static final String[] MODEL_NAME_K = new String[] { "invgauss", "invgauss", "invgauss", "gamma", "gamma", "gamma" };
+public static final String[] MODEL_NAME_R = new String[] { "gamma", "empirical", "empirical", "empirical", "gamma", "empirical" };
+
+// Sampel empiris terurut (identik dengan input_models.json)
+private static final double[] EMP_Selasa_S2_RFID = new double[] {
+        5.15, 5.15, 5.15, 8.36, 8.36, 8.36, 8.93, 8.93, 8.93, 9.7,
+        9.7, 9.7, 9.7, 9.7, 9.7, 9.7, 10.24, 10.24, 10.24, 10.44,
+        10.44, 12.95, 12.95, 13.13, 13.13, 13.13, 13.13, 13.5, 13.5, 13.5,
+        13.5, 13.5, 13.5, 13.5, 13.5, 13.5, 13.72, 14.76, 14.76, 17.51,
+        17.51, 17.51, 18.5, 18.5, 18.61, 18.61, 18.61, 18.61, 18.61, 18.61,
+        18.78, 18.78, 18.78, 19.79, 19.79, 20.71, 21.38, 21.38, 21.38, 21.38,
+        21.38, 21.38, 21.38, 21.38, 21.76, 21.76, 21.76, 22.07, 22.07, 22.07,
+        24.63, 24.63, 24.63, 24.63, 34.97, 34.97, 34.97, 34.97, 40.56, 40.56,
+        40.56
+    };
+private static final double[] EMP_Selasa_S3_RFID = new double[] {
+        3.09, 3.09, 3.09, 3.09, 5.4, 5.92, 5.92, 5.92, 5.92, 5.92,
+        5.92, 5.92, 6.08, 6.08, 6.08, 6.48, 6.49, 6.49, 6.49, 6.49,
+        6.49, 6.54, 6.54, 6.83, 6.87, 6.87, 6.87, 6.87, 6.98, 6.98,
+        7.01, 7.01, 7.01, 7.1, 7.1, 7.1, 7.68, 7.68, 7.68, 7.68,
+        7.68, 7.68, 7.88, 8.0, 8.0, 8.0, 8.0, 8.0, 8.61, 8.61,
+        8.61, 8.61, 8.9, 8.9, 8.9, 8.93, 8.93, 8.93, 8.93, 8.97,
+        8.97, 9.09, 9.09, 9.25, 9.25, 9.25, 9.25, 9.58, 9.58, 9.58,
+        9.58, 9.58, 9.58, 9.58, 9.96, 9.96, 9.96, 9.96, 9.96, 10.31,
+        10.31, 10.31, 10.31, 10.31, 10.31, 10.31, 10.31, 10.31, 10.64, 10.64,
+        10.64, 10.81, 10.81, 11.03, 11.03, 11.03, 11.03, 11.03, 11.03, 11.39,
+        11.39, 11.39, 11.39, 11.71, 11.71, 11.71, 13.39, 13.57, 13.57, 13.79,
+        13.79, 13.79, 13.79, 13.88, 13.88, 13.88, 13.88, 14.49, 14.49, 14.49,
+        14.58, 14.58, 14.58, 15.27, 15.27, 15.27, 15.27, 15.27, 15.29, 15.64,
+        15.64, 15.64, 15.64, 15.64, 15.64, 16.87, 16.87, 16.87, 17.22, 17.22,
+        18.49, 18.49, 18.5, 18.5, 18.5, 18.5, 18.5, 18.9, 18.9, 19.69,
+        19.69, 20.2, 20.2, 20.2, 20.2, 20.2, 20.2, 20.2, 20.2, 20.2,
+        20.2, 20.8, 20.8, 20.8, 21.72, 21.78, 22.36, 22.36, 22.36, 22.36,
+        22.76, 22.76, 22.76, 23.5, 23.5, 23.5, 23.67, 23.67, 26.87, 26.87,
+        26.87, 26.87, 26.87, 26.87, 28.8, 34.0, 34.0, 34.0, 34.0, 34.0,
+        34.89, 34.89, 34.89, 37.78, 37.78
+    };
+private static final double[] EMP_Rabu_S1_RFID = new double[] {
+        4.7, 4.7, 6.1, 6.1, 6.1, 6.1, 7.4, 7.4, 8.0, 8.0,
+        8.3, 8.3, 8.5, 8.6, 8.6, 8.6, 9.7, 11.0, 12.9, 15.0,
+        15.0, 15.0, 15.0, 18.8, 18.8, 19.5, 19.5, 19.5, 21.8, 22.0,
+        22.0
+    };
+private static final double[] EMP_Rabu_S3_RFID = new double[] {
+        6.26, 6.28, 6.28, 6.5, 6.55, 6.55, 6.75, 6.75, 7.29, 7.29,
+        7.74, 7.74, 7.93, 8.23, 8.23, 8.38, 8.38, 8.56, 8.56, 8.59,
+        8.59, 8.64, 8.64, 8.64, 9.08, 9.08, 9.08, 10.04, 10.12, 11.68,
+        11.68, 11.68, 13.64, 13.64, 13.77, 14.76, 14.76, 15.07, 15.07, 15.25,
+        15.25, 17.03, 17.03, 18.35, 18.35, 18.35, 20.03, 21.27, 21.27, 22.28,
+        24.33, 24.93, 24.93
+    };
+
+// Jejak per-kendaraan untuk perhitungan metrik eksak (sama dengan tap_out_simpy.py)
+private final ArrayList<Double> logArr = new ArrayList<>();
+private final ArrayList<Double> logStart = new ArrayList<>();
+private final ArrayList<Double> logEnd = new ArrayList<>();
+private final ArrayList<Double> logSvc = new ArrayList<>();
+private final ArrayList<Boolean> logRfid = new ArrayList<>();
+private int inSystemCount = 0;
+
+// Sampler Inverse Gaussian (Michael-Schucany-Haas, 1976)
+// Menggunakan getDefaultRandomGenerator().nextGaussian() agar urutan argumen aman
+// dan reproduktif mengikuti seed eksperimen AnyLogic.
+public double sampleInvGauss(double mu, double lambda) {
+    Random rng = getDefaultRandomGenerator();
+    double v = rng.nextGaussian();
+    double y = v * v;
+    double x = mu + (mu * mu * y) / (2.0 * lambda)
+        - (mu / (2.0 * lambda)) * Math.sqrt(4.0 * mu * lambda * y + mu * mu * y * y);
+    double u = rng.nextDouble();
+    double candidate = (u <= mu / (mu + x)) ? x : (mu * mu / x);
+    return Math.max(1e-6, candidate);
+}
+
+// Sampler Distribusi Empiris (inverse-CDF persis tap_out_simpy.py)
+public double sampleEmpirical(double[] sortedSamples) {
+    double u = getDefaultRandomGenerator().nextDouble();
+    u = Math.max(1e-12, Math.min(1.0 - 1e-12, u));
+    int idx = (int) Math.min(Math.floor(u * sortedSamples.length), sortedSamples.length - 1);
+    return sortedSamples[idx];
+}
+
+public double sampleServiceTime(int cIdx, boolean isRfid) {
+    double val = 1.0;
+    if (isRfid) {
+        switch (cIdx) {
+            case 0: val = gamma(4.1401449693329875, 3.7105901040117355, 0.0); break;
+            case 1: val = sampleEmpirical(EMP_Selasa_S2_RFID); break;
+            case 2: val = sampleEmpirical(EMP_Selasa_S3_RFID); break;
+            case 3: val = sampleEmpirical(EMP_Rabu_S1_RFID); break;
+            case 4: val = gamma(6.4721500748895995, 1.7309127790764909, 0.0); break;
+            case 5: val = sampleEmpirical(EMP_Rabu_S3_RFID); break;
+            default: val = 1.0; break;
+        }
+    } else {
+        switch (cIdx) {
+            case 0: val = sampleInvGauss(14.847567567567568, 104.61110108408417); break;
+            case 1: val = sampleInvGauss(12.535897435897436, 64.90664166869803); break;
+            case 2: val = sampleInvGauss(15.51576923076923, 134.94207558343618); break;
+            case 3: val = gamma(7.4312074409011615, 1.6409877728384892, 0.0); break;
+            case 4: val = gamma(7.9972677772876875, 1.4689659784905416, 0.0); break;
+            case 5: val = gamma(8.42309299667661, 1.3851070207232534, 0.0); break;
+            default: val = 1.0; break;
+        }
+    }
+    return Math.max(1e-6, val);
+}
+
+// =========================================================================
+// Helper Konfigurasi Sel, Skenario, & Jalur
+// =========================================================================
+public int safeCellIndex() {
+    return Math.max(0, Math.min(CELL_NAMES.length - 1, cellIndex));
+}
+
+public int safeScenarioIndex() {
+    return Math.max(0, Math.min(SCENARIO_NAMES.length - 1, scenarioIndex));
+}
+
+public String getCellName() {
+    return CELL_NAMES[safeCellIndex()];
+}
+
+public String getScenarioName() {
+    return SCENARIO_NAMES[safeScenarioIndex()];
+}
+
+public int getActiveLanesK() {
+    int c = safeCellIndex();
+    int tot = CELL_LANES_K[c] + CELL_LANES_R[c];
+    int s = safeScenarioIndex();
+    if (s == 1) return 0;       // Full RFID
+    if (s == 2) return tot;     // Full Karcis
+    return CELL_LANES_K[c];     // As-Is
+}
+
+public int getActiveLanesR() {
+    int c = safeCellIndex();
+    int tot = CELL_LANES_K[c] + CELL_LANES_R[c];
+    int s = safeScenarioIndex();
+    if (s == 1) return tot;     // Full RFID
+    if (s == 2) return 0;       // Full Karcis
+    return CELL_LANES_R[c];     // As-Is
+}
+
+public int getTotalActiveLanes() {
+    return getActiveLanesK() + getActiveLanesR();
+}
+
+public double getPRfid() {
+    int s = safeScenarioIndex();
+    if (s == 1) return 1.0;
+    if (s == 2) return 0.0;
+    return CELL_P_RFID[safeCellIndex()];
+}
+
+public double getArrivalRatePerSecond() {
+    if (arrivalsClosed) return 0.0;
+    return CELL_RATE_PER_HOUR[safeCellIndex()] * rateMultiplier / 3600.0;
+}
+
+public boolean isLaneActive(int idx) {
+    return idx >= 0 && idx < getTotalActiveLanes();
+}
+
+// Penataan jalur: indeks 0..lanesK-1 adalah Karcis, sisanya sampai lanesK+lanesR-1 adalah RFID
+public boolean isLaneRfid(int idx) {
+    return idx >= getActiveLanesK() && idx < getTotalActiveLanes();
+}
+
+public String getLaneRoleLabel(int idx) {
+    if (!isLaneActive(idx)) return "Nonaktif";
+    return isLaneRfid(idx) ? "RFID" : "Karcis";
+}
+
+public int getLaneQueueSize(int idx) {
+    if (idx == 0) return queueLane1.size();
+    if (idx == 1) return queueLane2.size();
+    if (idx == 2) return queueLane3.size();
+    return 0;
+}
+
+public int getLaneBusy(int idx) {
+    if (idx == 0) return delayLane1.size();
+    if (idx == 1) return delayLane2.size();
+    if (idx == 2) return delayLane3.size();
+    return 0;
+}
+
+public int getLaneLoad(int idx) {
+    return getLaneQueueSize(idx) + getLaneBusy(idx);
+}
+
+public int getTotalQueueSize() {
+    return queueLane1.size() + queueLane2.size() + queueLane3.size();
+}
+
+public int getTotalBusy() {
+    return delayLane1.size() + delayLane2.size() + delayLane3.size();
+}
+
+public int getTotalInSystem() {
+    return inSystemCount;
+}
+
+// Join-the-Shortest-Queue (JSQ): pilih jalur aktif bertipe sama dengan (antrian + sibuk)
+// paling kecil; seri diputus ke indeks jalur terendah (identik tap_out_simpy.py).
+public int chooseShortestLane(boolean isRfid) {
+    int bestIdx = -1;
+    int bestLoad = Integer.MAX_VALUE;
+    int total = getTotalActiveLanes();
+    for (int j = 0; j < total; j++) {
+        if (isLaneRfid(j) != isRfid) continue;
+        int ld = getLaneLoad(j);
+        if (ld < bestLoad) {
+            bestLoad = ld;
+            bestIdx = j;
+        }
+    }
+    return bestIdx >= 0 ? bestIdx : 0;
+}
+
+// =========================================================================
+// Hook Siklus Hidup Kendaraan & Pengosongan Sistem (Drain)
+// =========================================================================
+public void onVehicleArrive(Vehicle v) {
+    v.arrivalTime = time();
+    v.isRfid = (getDefaultRandomGenerator().nextDouble() < getPRfid());
+    v.serviceTime = sampleServiceTime(safeCellIndex(), v.isRfid);
+    v.laneIdx = chooseShortestLane(v.isRfid);
+    nArrivalsAll++;
+    inSystemCount++;
+}
+
+public void onVehicleExit(Vehicle v) {
+    double endT = time();
+    logArr.add(v.arrivalTime);
+    logStart.add(v.serviceStartTime);
+    logEnd.add(endT);
+    logSvc.add(v.serviceTime);
+    logRfid.add(v.isRfid);
+    if (endT <= sessionDuration + 1e-9) {
+        nServedInWindow++;
+    }
+    inSystemCount = Math.max(0, inSystemCount - 1);
+    checkDrainComplete();
+}
+
+public void checkDrainComplete() {
+    if (arrivalsClosed && inSystemCount == 0 && !metricsFinalized) {
+        finalizeMetrics();
+        finishSimulation();
+    }
+}
+
+// =========================================================================
+// Perhitungan Metrik Eksak (identik dengan compute_metrics di tap_out_simpy.py)
+// =========================================================================
+private double overlap(double a, double b, double lo, double hi) {
+    return Math.max(0.0, Math.min(b, hi) - Math.max(a, lo));
+}
+
+private double percentileLinear(ArrayList<Double> vals, double p) {
+    if (vals.isEmpty()) return Double.NaN;
+    double[] arr = new double[vals.size()];
+    for (int i = 0; i < vals.size(); i++) arr[i] = vals.get(i);
+    Arrays.sort(arr);
+    if (arr.length == 1) return arr[0];
+    double pos = (p / 100.0) * (arr.length - 1);
+    int lo = (int) Math.floor(pos);
+    int hi = (int) Math.ceil(pos);
+    double frac = pos - lo;
+    return arr[lo] + frac * (arr[hi] - arr[lo]);
+}
+
+private int maxQueueForMask(int mode) {
+    // mode: 0=Semua, 1=Karcis, 2=RFID
+    ArrayList<double[]> events = new ArrayList<>();
+    for (int i = 0; i < logArr.size(); i++) {
+        boolean r = logRfid.get(i);
+        if (mode == 1 && r) continue;
+        if (mode == 2 && !r) continue;
+        double a = logArr.get(i);
+        double s = logStart.get(i);
+        if (s > a + 1e-12) {
+            events.add(new double[] { a, 1.0 });
+            events.add(new double[] { s, -1.0 });
+        }
+    }
+    if (events.isEmpty()) return 0;
+    events.sort((e1, e2) -> {
+        int cmp = Double.compare(e1[0], e2[0]);
+        if (cmp != 0) return cmp;
+        return Double.compare(e1[1], e2[1]); // keluar antrian (-1) diproses dulu
+    });
+    int cur = 0;
+    int maxQ = 0;
+    for (double[] ev : events) {
+        cur += (int) ev[1];
+        if (cur > maxQ) maxQ = cur;
+    }
+    return maxQ;
+}
+
+private double[] computeGroupMetrics(int mode, int capacity) {
+    // Return: [wqMean, wqP95, wqMax, pWait0, pWaitThr, wMean, wP95, lqAvg, lqMax, util, load, overtime]
+    double T = sessionDuration;
+    ArrayList<Double> wqs = new ArrayList<>();
+    ArrayList<Double> ws = new ArrayList<>();
+    double sumWq = 0.0, maxWq = 0.0, sumW = 0.0, sumSvc = 0.0;
+    int cntWait0 = 0, cntWaitThr = 0;
+    double qArea = 0.0, busyArea = 0.0, maxEnd = 0.0;
+
+    for (int i = 0; i < logArr.size(); i++) {
+        boolean r = logRfid.get(i);
+        if (mode == 1 && r) continue;
+        if (mode == 2 && !r) continue;
+        double a = logArr.get(i);
+        double s = logStart.get(i);
+        double e = logEnd.get(i);
+        double svc = logSvc.get(i);
+        double wq = Math.max(0.0, s - a);
+        double w = Math.max(0.0, e - a);
+        wqs.add(wq);
+        ws.add(w);
+        sumWq += wq;
+        if (wq > maxWq) maxWq = wq;
+        if (wq > 1e-9) cntWait0++;
+        if (wq > waitThreshold) cntWaitThr++;
+        sumW += w;
+        sumSvc += svc;
+        qArea += overlap(a, s, 0.0, T);
+        busyArea += overlap(s, e, 0.0, T);
+        if (e > maxEnd) maxEnd = e;
+    }
+
+    int n = wqs.size();
+    double[] res = new double[12];
+    Arrays.fill(res, Double.NaN);
+    if (n > 0) {
+        res[0] = sumWq / n;
+        res[1] = percentileLinear(wqs, 95.0);
+        res[2] = maxWq;
+        res[3] = (double) cntWait0 / n;
+        res[4] = (double) cntWaitThr / n;
+        res[5] = sumW / n;
+        res[6] = percentileLinear(ws, 95.0);
+        res[7] = qArea / T;
+        res[8] = (double) maxQueueForMask(mode);
+        if (capacity > 0) {
+            res[9] = busyArea / (capacity * T);
+            res[10] = sumSvc / (capacity * T);
+        }
+        res[11] = Math.max(0.0, maxEnd - T);
+    } else if (capacity > 0) {
+        res[7] = 0.0;
+        res[8] = 0.0;
+        res[9] = 0.0;
+        res[10] = 0.0;
+        res[11] = 0.0;
+    }
+    return res;
+}
+
+public void finalizeMetrics() {
+    if (metricsFinalized) return;
+    metricsFinalized = true;
+    int cAll = getTotalActiveLanes();
+    int cK = getActiveLanesK();
+    int cR = getActiveLanesR();
+
+    double[] mAll = computeGroupMetrics(0, cAll);
+    wqMean = mAll[0];
+    wqP95 = mAll[1];
+    wqMax = mAll[2];
+    pWaitGt0 = mAll[3];
+    pWaitGtThr = mAll[4];
+    wMean = mAll[5];
+    wP95 = mAll[6];
+    lqAvg = mAll[7];
+    lqMax = mAll[8];
+    utilMean = mAll[9];
+    loadMean = mAll[10];
+    overtimeS = mAll[11];
+
+    double[] mK = computeGroupMetrics(1, cK);
+    wqMeanKarcis = mK[0];
+    lqAvgKarcis = mK[7];
+    utilKarcis = mK[9];
+
+    double[] mR = computeGroupMetrics(2, cR);
+    wqMeanRfid = mR[0];
+    lqAvgRfid = mR[7];
+    utilRfid = mR[9];
+}
+
+// Getter langsung untuk tampilan live dashboard sebelum selesai
+public String getPhaseLabel() {
+    if (metricsFinalized) return "Selesai (System Drained)";
+    if (arrivalsClosed) return "Pengosongan Antrian (Drain)";
+    return "Kedatangan Aktif";
+}
+
+public double getLiveWqMean() {
+    if (metricsFinalized) return wqMean;
+    if (logArr.isEmpty()) return 0.0;
+    double sum = 0.0;
+    for (int i = 0; i < logArr.size(); i++) sum += Math.max(0.0, logStart.get(i) - logArr.get(i));
+    return sum / logArr.size();
+}
+
+public double getLiveWqMax() {
+    if (metricsFinalized) return wqMax;
+    double mx = 0.0;
+    for (int i = 0; i < logArr.size(); i++) {
+        double wq = Math.max(0.0, logStart.get(i) - logArr.get(i));
+        if (wq > mx) mx = wq;
+    }
+    return mx;
+}
+
+public double getLiveUtil() {
+    if (metricsFinalized) return utilMean;
+    double t = Math.min(time(), sessionDuration);
+    int c = getTotalActiveLanes();
+    if (t <= 1e-6 || c <= 0) return 0.0;
+    double busy = 0.0;
+    for (int i = 0; i < logArr.size(); i++) busy += overlap(logStart.get(i), logEnd.get(i), 0.0, t);
+    return Math.min(1.0, busy / (c * t));
+}
+
+public String getLiveSummaryText() {
+    return String.format(
+        "Status        : %s\n" +
+        "Kedatangan    : %d kendaraan\n" +
+        "Selesai (<=T) : %d kendaraan\n" +
+        "Di sistem     : %d (antre=%d, sibuk=%d)\n" +
+        "Wq rata-rata  : %.2f s\n" +
+        "Wq maks       : %.2f s\n" +
+        "Wq P95        : %s\n" +
+        "Lq rata-rata  : %s\n" +
+        "Utilisasi     : %.1f%%\n" +
+        "Overtime      : %.1f s",
+        getPhaseLabel(),
+        nArrivalsAll,
+        nServedInWindow,
+        getTotalInSystem(), getTotalQueueSize(), getTotalBusy(),
+        getLiveWqMean(),
+        getLiveWqMax(),
+        metricsFinalized ? String.format("%.2f s", wqP95) : "(akhir run)",
+        metricsFinalized ? String.format("%.3f kend", lqAvg) : String.format("%d (live)", getTotalQueueSize()),
+        100.0 * getLiveUtil(),
+        metricsFinalized ? overtimeS : Math.max(0.0, time() - sessionDuration)
+    );
+}
+
+public String getHeaderSubtitle() {
+    return String.format(
+        "Sel: %s | Skenario: %s (Karcis=%d, RFID=%d) | Pengali Laju: %.2fx | t = %.0f / %.0f s | %s",
+        getCellName(), getScenarioName(), getActiveLanesK(), getActiveLanesR(),
+        rateMultiplier, time(), sessionDuration, getPhaseLabel()
+    );
+}
+
+public String getLaneCardText(int idx) {
+    if (!isLaneActive(idx)) {
+        return String.format("JALUR %d\n[ NONAKTIF ]", idx + 1);
+    }
+    String tipe = getLaneRoleLabel(idx);
+    int q = getLaneQueueSize(idx);
+    int b = getLaneBusy(idx);
+    String modelNm = isLaneRfid(idx) ? MODEL_NAME_R[safeCellIndex()] : MODEL_NAME_K[safeCellIndex()];
+    return String.format(
+        "JALUR %d (%s)\nModel: %s\nAntre: %d  |  Status: %s",
+        idx + 1, tipe, modelNm, q, b > 0 ? "SIBUK" : "KOSONG"
+    );
+}
+
+public java.awt.Color getLaneFillColor(int idx) {
+    if (!isLaneActive(idx)) return new java.awt.Color(0xD8, 0xD8, 0xD8);          // nonaktif (abu)
+    if (getLaneBusy(idx) > 0) return isLaneRfid(idx)
+        ? new java.awt.Color(0x22, 0x8B, 0xE6) : new java.awt.Color(0xFF, 0x98, 0x00); // sibuk (biru / oranye)
+    return isLaneRfid(idx)
+        ? new java.awt.Color(0xCD, 0xE8, 0xFF) : new java.awt.Color(0xFF, 0xF3, 0xB0); // kosong (biru muda / kuning muda)
+}
+
+// Helper visualisasi 2D Gerbang Keluar (booth, lampu LED, palang pintu animasi, & label)
+public java.awt.Color getGateBoothColor(int idx) {
+    if (!isLaneActive(idx)) return new java.awt.Color(0x64, 0x74, 0x8B);          // abu nonaktif
+    return isLaneRfid(idx)
+        ? new java.awt.Color(0x1D, 0x4E, 0xD8)                                    // biru RFID
+        : new java.awt.Color(0xEA, 0x58, 0x0C);                                   // oranye Karcis
+}
+
+public java.awt.Color getGateLampColor(int idx) {
+    if (!isLaneActive(idx)) return new java.awt.Color(0x94, 0xA3, 0xB8);          // abu mati
+    return getLaneBusy(idx) > 0
+        ? new java.awt.Color(0xEF, 0x44, 0x44)                                    // merah sibuk
+        : new java.awt.Color(0x22, 0xC5, 0x5E);                                   // hijau kosong
+}
+
+public java.awt.Color getBarrierColor(int idx) {
+    if (!isLaneActive(idx)) return new java.awt.Color(0x64, 0x74, 0x8B);          // abu nonaktif
+    return getLaneBusy(idx) > 0
+        ? new java.awt.Color(0xDC, 0x26, 0x26)                                    // merah tertutup
+        : new java.awt.Color(0x16, 0xA3, 0x4A);                                   // hijau terbuka
+}
+
+public double getBarrierRotation(int idx) {
+    if (!isLaneActive(idx) || getLaneBusy(idx) > 0) return 0.0;                   // vertikal (menutup jalur)
+    return -1.35;                                                                 // terangkat (membuka jalur)
+}
+
+public String getLaneShortLabel(int idx) {
+    if (!isLaneActive(idx)) {
+        return String.format("J%d · Nonaktif", idx + 1);
+    }
+    return String.format("J%d · %s\nAntre: %d", idx + 1, getLaneRoleLabel(idx), getLaneQueueSize(idx));
+}

@@ -3,13 +3,22 @@
 Model **Discrete Event Simulation (DES)** gerbang keluar (*tap-out*) **Karcis vs RFID** dalam format proyek **AnyLogic 8.9.10 Personal Learning Edition**, dikonversi dari model Python/SimPy asal di [NarendraYSF/Simod-UAS-Model-Tap-Out](https://github.com/NarendraYSF/Simod-UAS-Model-Tap-Out).
 
 ## Isi Repository
-- [`TapOutModel/TapOutModel.alp`](TapOutModel/TapOutModel.alp) — File proyek AnyLogic 8.9.10 PLE siap dibuka & dijalankan.
+- [`TapOutModel/TapOutModel.alp`](TapOutModel/TapOutModel.alp) — File proyek AnyLogic PLE siap dibuka & dijalankan (terakhir disimpan dengan versi 8.9.11).
 - [`build_anylogic_model.py`](build_anylogic_model.py) — Skrip generator Python (standard library) untuk membangun ulang `TapOutModel.alp` dari folder `data/`.
 - [`data/`](data/) — Parameter 6 sel & 12 model distribusi waktu layanan hasil fitting:
   - `00_parameter_model.csv`
   - `03_model_input_terpilih.csv`
   - `input_models.json`
 - [`Panduan_Lengkap_Model_TapOut_SimPy_dan_AnyLogic.pdf`](Panduan_Lengkap_Model_TapOut_SimPy_dan_AnyLogic.pdf) — Panduan lengkap 13 halaman (Bahasa Indonesia): penjelasan tiap variabel, diagram blok, perbandingan SimPy vs AnyLogic, interpretasi hasil, dan **panduan membuat model AnyLogic secara manual dari nol (8 langkah)**.
+- [`Laporan/`](Laporan/) — Laporan lengkap 46 halaman; perbandingan SimPy dan AnyLogic ada di Bagian 6.8 dan 6.9.
+- [`Perbandingan SimPy vs AnyLogic/`](Perbandingan%20SimPy%20vs%20AnyLogic/) — Versi Word Bagian 6.8 dan 6.9, serta data empat kali eksperimen 900 run.
+- [`Modul Tutorial AnyLogic/`](Modul%20Tutorial%20AnyLogic/) — Bahan belajar membuat model dari nol:
+  - `Modul Tutorial AnyLogic Tap-Out.docx` — modul langkah demi langkah.
+  - `Video/Video Tutorial AnyLogic.mp4` — video 25 menit tanpa suara, dengan nomor tahap yang sama seperti modul.
+  - `kode/` — potongan kode yang tinggal disalin.
+  - `Contoh Jadi/` — contoh model yang sudah selesai. `Rekaman/` adalah model yang dirakit di video dengan bantuan asisten AI.
+
+Kode SimPy, data CSV, dan hasil simulasinya ada di [repo SimPy](https://github.com/NarendraYSF/Simod-UAS-Model-Tap-Out).
 
 ## Fitur Utama Model
 - **Animasi 2D Gerbang & Kendaraan Nyata** (AnyLogic Space Markup):
@@ -29,7 +38,7 @@ Model **Discrete Event Simulation (DES)** gerbang keluar (*tap-out*) **Karcis vs
   3. `SensitivityAnalysis` — Default `Selasa-S3`, 3 skenario × 5 pengali laju (`0.8..1.6`) × 30 replikasi (`450 run` paralel), ekspor `hasil_anylogic_sensitivitas.csv`.
 
 ## Cara Menjalankan
-1. Buka **AnyLogic 8.9.10 PLE**.
+1. Buka **AnyLogic PLE** versi 8.9.11.
 2. Pilih **File → Open...** dan arahkan ke `TapOutModel/TapOutModel.alp`.
 3. Di panel **Projects**, klik kanan **`Simulation: Main`** → **Run** → tekan **Play (▶)**.
    - Ubah kecepatan animasi ke `x10`–`x20` untuk melihat mobil mengantre & palang pintu bergerak, atau klik **Virtual Time (`>>|`)** untuk langsung melihat hasil akhir di `3600 s + drain`.

@@ -1,0 +1,1 @@
+String.format("Progress: %d / %d run selesai (%.1f%%)", completedRuns, getMaximumIterations(), 100.0 * completedRuns / Math.max(1, getMaximumIterations()))

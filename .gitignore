@@ -8,3 +8,8 @@ TapOutModel/src-gen/
 __pycache__/
 *.pyc
 hasil_anylogic_*.csv
+
+# Data hasil yang dipakai laporan dan contoh modul tetap disimpan
+!Modul Tutorial AnyLogic/Contoh Jadi/**/hasil_anylogic_*.csv
+# Rekaman mentah tidak diunggah
+*.mkv
