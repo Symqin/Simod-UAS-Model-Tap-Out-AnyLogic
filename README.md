@@ -9,7 +9,6 @@ Model **Discrete Event Simulation (DES)** gerbang keluar (*tap-out*) **Karcis vs
   - `00_parameter_model.csv`
   - `03_model_input_terpilih.csv`
   - `input_models.json`
-- [`Panduan_Lengkap_Model_TapOut_SimPy_dan_AnyLogic.pdf`](Panduan_Lengkap_Model_TapOut_SimPy_dan_AnyLogic.pdf) — Panduan lengkap 13 halaman (Bahasa Indonesia): penjelasan tiap variabel, diagram blok, perbandingan SimPy vs AnyLogic, interpretasi hasil, dan **panduan membuat model AnyLogic secara manual dari nol (8 langkah)**.
 - [`Modul Tutorial AnyLogic/`](Modul%20Tutorial%20AnyLogic/) — Bahan belajar membuat model dari nol:
   - `Modul Tutorial AnyLogic Tap-Out.docx` — modul langkah demi langkah.
   - `Video/Video Tutorial AnyLogic.mp4` — video 25 menit tanpa suara, dengan nomor tahap yang sama seperti modul.
@@ -48,4 +47,4 @@ python3 build_anylogic_model.py
 
 ## Catatan
 - Untuk mengubah jumlah replikasi pada eksperimen multi-run menjadi `N`, ubah rentang parameter `repIndex` menjadi `From = 0, To = N - 1, Step = 1`.
-- Penjelasan lengkap setiap variabel dan cara merakit ulang secara manual tersedia di [`Panduan_Lengkap_Model_TapOut_SimPy_dan_AnyLogic.pdf`](Panduan_Lengkap_Model_TapOut_SimPy_dan_AnyLogic.pdf).
+- Cara merakit ulang model secara manual tersedia di [`Modul Tutorial AnyLogic/`](Modul%20Tutorial%20AnyLogic/).
